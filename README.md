@@ -5,8 +5,8 @@ Mac-App zum schnellen Aussortieren von Fotos und Videos nach einem Shooting: Kar
 *MaiPhoto is a native macOS app for culling photos and videos. The interface is in German only.*
 
 <p align="center">
-  <a href="https://github.com/vannguyethung/maiphoto-app/blob/main/maiphoto.mp4"><img src="maiphoto-video.jpg" width="270" alt="Video zu MaiPhoto ansehen"></a><br>
-  <a href="https://github.com/vannguyethung/maiphoto-app/blob/main/maiphoto.mp4">Video ansehen (48 Sekunden, mit Musik)</a>
+  <img src="maiphoto-video.gif" width="300" alt="Kurzer Film: Karte einlesen, aussortieren, Personen und Kapitel, auf dem iPhone wischen, ausgeben"><br>
+  <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/maiphoto.mp4">Mit Musik herunterladen (MP4, 4 MB)</a>
 </p>
 
 ## Was die App kann
