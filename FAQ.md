@@ -1,6 +1,6 @@
 # FAQ
 
-[Deutsch](FAQ.de.md) · [Back to MaiPhoto](README.md)
+[Deutsch](FAQ.de.md) · [Back to MaiPhoto](README.md) · [Video tutorials](TUTORIALS.md)
 
 ## Installation
 

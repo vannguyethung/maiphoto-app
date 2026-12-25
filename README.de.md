@@ -1,6 +1,6 @@
 # MaiPhoto
 
-[English](README.md) · [Häufige Fragen](FAQ.de.md)
+[English](README.md) · [Video-Anleitungen (Englisch)](TUTORIALS.md) · [Häufige Fragen](FAQ.de.md)
 
 Mac-App zum Aussortieren von Fotos **und Videos** nach einem Shooting. Karte einlesen, behalten oder verwerfen, Belichtung und Farbe anpassen, Auswahl an Lightroom oder DaVinci Resolve übergeben. Alles läuft auf dem eigenen Mac, ohne Konto und ohne Cloud.
 
@@ -90,7 +90,7 @@ Von Hand: „MaiPhoto“ > „Nach Updates suchen …“. Abschalten: in den Ein
 
 ## Fragen und Fehler
 
-Viele Antworten stehen in den [häufigen Fragen](FAQ.de.md). Alles andere gern als [Issue](https://github.com/vannguyethung/maiphoto-app/issues). Bitte keine privaten Fotos anhängen, Issues sind öffentlich.
+Die [Video-Anleitungen](TUTORIALS.md) zeigen die wichtigsten Funktionen Schritt für Schritt, viele Antworten stehen in den [häufigen Fragen](FAQ.de.md). Alles andere gern als [Issue](https://github.com/vannguyethung/maiphoto-app/issues). Bitte keine privaten Fotos anhängen, Issues sind öffentlich.
 
 ## Lizenzen
 

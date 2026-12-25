@@ -1,6 +1,6 @@
 # Häufige Fragen
 
-[English](FAQ.md) · [Zurück zu MaiPhoto](README.de.md)
+[English](FAQ.md) · [Zurück zu MaiPhoto](README.de.md) · [Video-Anleitungen (Englisch)](TUTORIALS.md)
 
 ## Installation
 

@@ -1,6 +1,6 @@
 # MaiPhoto
 
-[Deutsch](README.de.md) · [FAQ](FAQ.md)
+[Deutsch](README.de.md) · [Video tutorials](TUTORIALS.md) · [FAQ](FAQ.md)
 
 A native Mac app for sorting photos **and videos** after a shoot. Import the card, keep or reject, adjust exposure and color, then hand your selection to Lightroom or DaVinci Resolve. Everything runs on your Mac, with no account and no cloud.
 
@@ -90,7 +90,7 @@ You can also check by hand in the MaiPhoto menu, or turn the automatic check off
 
 ## Questions and bugs
 
-Many answers are in the [FAQ](FAQ.md). For anything else, please open an [issue](https://github.com/vannguyethung/maiphoto-app/issues). Don’t attach private photos, issues are public.
+The [video tutorials](TUTORIALS.md) show the most important features step by step, and many answers are in the [FAQ](FAQ.md). For anything else, please open an [issue](https://github.com/vannguyethung/maiphoto-app/issues). Don’t attach private photos, issues are public.
 
 ## Licenses
 
