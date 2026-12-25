@@ -79,14 +79,16 @@ shasum -a 256 -c MaiPhoto-*-mac.zip.sha256
 
 ## Updates
 
-MaiPhoto asks GitHub at launch and then once a day whether there is a new version, and shows it on the start page. “What’s New” lists the changes since your version, “Download” opens the download in your browser. Then quit MaiPhoto and replace the old app in your Applications folder. Your shoots, decisions and settings are kept. After an update macOS will probably ask you to allow the app and its folder access once more.
+MaiPhoto asks GitHub at launch and then once a day whether there is a new version, and shows it on the start page. “What’s New” lists the changes since your version, “Install” downloads it, checks that it is genuine, replaces the app and restarts. Your shoots, decisions and settings are kept, and the old version goes to the Trash. macOS may ask once more for access to your folders.
+
+Versions 0.1.0 and 0.2.0 can’t do this yet. Download the ZIP once more, quit MaiPhoto and replace the old app.
 
 You can also check by hand in the MaiPhoto menu, or turn the automatic check off in the settings.
 
 ## Privacy
 
 - Photos, videos, decisions and recognized faces stay on your Mac. There are no usage statistics.
-- The only thing that goes to the internet is the update check. As with any page view, GitHub sees your IP address.
+- The only things that go to the internet are the update check and the update itself when you install it. As with any page view, GitHub sees your IP address.
 - Faces are compared locally and stored in `~/Library/Application Support/MaiPhoto`. For client work, you are responsible for being allowed to do that.
 - Sharing to the iPhone only runs while you use it, only accepts connections from your local network and needs both the key in the QR code and the password shown on the Mac. After several wrong attempts it is locked for a while. It is not encrypted, so only use it on your own Wi-Fi.
 

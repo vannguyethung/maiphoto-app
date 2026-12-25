@@ -18,6 +18,10 @@ Nein. MaiPhoto braucht einen Mac mit Apple-Chip (M1 oder neuer) und macOS 14 ode
 
 Nein. Deine Entscheidungen speichert MaiPhoto in einer eigenen Datei auf diesem Mac. Für Lightroom schreibt es Sterne, Farben, Stichwörter und Regler in kleine XMP-Dateien neben den RAWs. Nur „Speicher freigeben …“ bewegt Originale, und zwar in den Papierkorb und erst, wenn du es bestätigst.
 
+### Wie aktualisiere ich MaiPhoto?
+
+Gibt es eine neue Version, steht sie auf der Startseite. „Installieren“ lädt sie, tauscht die App aus und startet neu. Deine Shootings, Entscheidungen und Einstellungen bleiben. Danach kann macOS noch einmal fragen, ob MaiPhoto auf deine Ordner zugreifen darf. Die alte Version liegt im Papierkorb.
+
 ### Werden verworfene Fotos gelöscht?
 
 Nicht von selbst. „Verworfen“ ist nur eine Markierung, und ⌘Z nimmt sie zurück. Erst „Speicher freigeben …“ legt verworfene RAWs in den Papierkorb, und nur, wenn du es bestätigst.

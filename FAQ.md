@@ -18,6 +18,10 @@ No. MaiPhoto needs a Mac with Apple silicon (M1 or newer) and macOS 14 or newer.
 
 No. MaiPhoto keeps your decisions in its own file on this Mac. For Lightroom it writes stars, colors, keywords and adjustments to small XMP files next to the RAWs. Only “Free Up Space…” moves originals, into the Trash and only after you confirm.
 
+### How do I update MaiPhoto?
+
+When there is a new version, it shows up on the home screen. “Install” downloads it, replaces the app and restarts. Your shoots, decisions and settings stay. macOS may ask again whether MaiPhoto can access your folders. The old version is in the Trash.
+
 ### Are rejected photos deleted?
 
 Not on their own. “Rejected” is only a mark, and ⌘Z takes it back. Only “Free Up Space…” moves rejected RAWs to the Trash, and only after you confirm.

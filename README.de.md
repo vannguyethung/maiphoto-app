@@ -77,14 +77,16 @@ shasum -a 256 -c MaiPhoto-*-mac.zip.sha256
 
 ## Updates
 
-MaiPhoto fragt beim Start und danach einmal am Tag bei GitHub, ob es eine neue Version gibt, und zeigt sie auf der Startseite an. „Was ist neu“ listet die Änderungen seit deiner Version, „Herunterladen“ öffnet den Download im Browser. Danach MaiPhoto beenden und die alte App im Ordner „Programme“ ersetzen. Shootings, Entscheidungen und Einstellungen bleiben erhalten. Nach einem Update fragt macOS wahrscheinlich noch einmal nach der Freigabe und nach dem Zugriff auf Ordner.
+MaiPhoto fragt beim Start und danach einmal am Tag bei GitHub, ob es eine neue Version gibt, und zeigt sie auf der Startseite an. „Was ist neu“ listet die Änderungen seit deiner Version, „Installieren“ lädt sie, prüft die Echtheit, tauscht die App aus und startet neu. Shootings, Entscheidungen und Einstellungen bleiben erhalten, die alte Version liegt im Papierkorb. Danach kann macOS noch einmal nach dem Zugriff auf Ordner fragen.
+
+Die Versionen 0.1.0 und 0.2.0 können das noch nicht. Lade dafür noch einmal die ZIP, beende MaiPhoto und ersetze die alte App.
 
 Von Hand: „MaiPhoto“ > „Nach Updates suchen …“. Abschalten: in den Einstellungen.
 
 ## Datenschutz
 
 - Fotos, Videos, Entscheidungen und erkannte Gesichter bleiben auf dem Mac. Es gibt keine Nutzungsstatistik.
-- Ins Internet geht nur die Suche nach Updates. GitHub sieht dabei wie bei jedem Seitenaufruf die IP-Adresse.
+- Ins Internet gehen nur die Suche nach Updates und das Laden, wenn du eins installierst. GitHub sieht dabei wie bei jedem Seitenaufruf die IP-Adresse.
 - Gesichter werden örtlich verglichen und in `~/Library/Application Support/MaiPhoto` gespeichert. Bei Aufträgen für Kunden bist du dafür verantwortlich, dass du das darfst.
 - Die Freigabe fürs iPhone läuft nur, solange du sie nutzt, nimmt nur Verbindungen aus dem lokalen Netz an und braucht den Schlüssel aus dem QR-Code und das Passwort, das MaiPhoto am Mac zeigt. Nach mehreren falschen Eingaben ist sie eine Weile gesperrt. Sie ist nicht verschlüsselt, nutze sie deshalb nur im eigenen WLAN.
 
