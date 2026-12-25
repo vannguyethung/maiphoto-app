@@ -6,7 +6,7 @@ A native Mac app for sorting photos **and videos** after a shoot. Import the car
 
 <p align="center">
   <img src="maiphoto-video.gif" width="300" alt="Short film: photo and video mode, importing a card, culling, focus check, best moments in a clip, swiping on the iPhone, adjusting exposure, Lightroom"><br>
-  <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/maiphoto.mp4">Watch with voice and music (MP4, 4.7 MB)</a>
+  <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/maiphoto.mp4">Download with voice and music (MP4, 4.7 MB)</a>
 </p>
 
 **[Download MaiPhoto](https://github.com/vannguyethung/maiphoto-app/releases/latest)** for Macs with Apple silicon, macOS 14 or newer.
