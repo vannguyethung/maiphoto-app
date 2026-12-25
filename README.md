@@ -57,6 +57,8 @@ Formats: RAF, CR2, CR3, NEF, ARW, ORF, RW2, DNG, JPEG, HEIF, TIFF, MOV and MP4. 
 3. Open it and allow it once, see below.
 4. macOS asks for permission the first time MaiPhoto opens a folder or an external drive.
 
+Or just give Claude this Repository and tell it to install it for you. 
+
 ### Allow it the first time
 
 MaiPhoto is not registered with Apple and has not been checked by Apple, so macOS blocks it at first. To allow it:
