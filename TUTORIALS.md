@@ -2,7 +2,7 @@
 
 [Back to MaiPhoto](README.md) · [FAQ](FAQ.md)
 
-Short, silent and drawn, so no real photos are shown. Each one takes about 20 seconds.
+Short and drawn, so no real photos are shown. Each one takes about 20 seconds. The previews on this page are silent: click one to get the video with a voice-over.
 
 - [Choose on your iPhone](#choose-on-your-iphone)
 - [Cut out the best moments](#cut-out-the-best-moments)
