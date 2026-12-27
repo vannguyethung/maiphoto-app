@@ -11,6 +11,8 @@ A native Mac app for sorting photos **and videos** after a shoot. Import the car
 
 **[Download MaiPhoto](https://github.com/vannguyethung/maiphoto-app/releases/latest)** for Macs with Apple silicon, macOS 14 or newer.
 
+MaiPhoto is free. If it saves you time, you can [buy me a beer](https://ko-fi.com/thienmai).
+
 ## Two modes, one app
 
 Switch between **Photos** and **Videos** at the top of the window, or see both together.
@@ -103,6 +105,10 @@ You can also check by hand in the MaiPhoto menu, or turn the automatic check off
 ## Questions and bugs
 
 The [video tutorials](TUTORIALS.md) show the most important features step by step, and many answers are in the [FAQ](FAQ.md). For anything else, please open an [issue](https://github.com/vannguyethung/maiphoto-app/issues). Don’t attach private photos, issues are public.
+
+## Buy me a beer
+
+MaiPhoto is free, and everything works without paying. If it saves you an evening of sorting, I’d be happy about a beer: [ko-fi.com/thienmai](https://ko-fi.com/thienmai). A tip is voluntary and doesn’t unlock anything.
 
 ## Terms of use and licenses
 

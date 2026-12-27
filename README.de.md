@@ -11,6 +11,8 @@ Mac-App zum Aussortieren von Fotos **und Videos** nach einem Shooting. Karte ein
 
 **[MaiPhoto herunterladen](https://github.com/vannguyethung/maiphoto-app/releases/latest)** für Macs mit Apple-Chip ab macOS 14.
 
+MaiPhoto ist kostenlos. Wenn es dir Zeit spart, kannst du mir [ein Bier ausgeben](https://ko-fi.com/thienmai).
+
 ## Zwei Modi, eine App
 
 Oben im Fenster wechselst du zwischen **Fotos** und **Videos** oder siehst beides zusammen.
@@ -101,6 +103,10 @@ Von Hand: „MaiPhoto“ > „Nach Updates suchen …“. Abschalten: in den Ein
 ## Fragen und Fehler
 
 Die [Video-Anleitungen](TUTORIALS.md) zeigen die wichtigsten Funktionen Schritt für Schritt, viele Antworten stehen in den [häufigen Fragen](FAQ.de.md). Alles andere gern als [Issue](https://github.com/vannguyethung/maiphoto-app/issues). Bitte keine privaten Fotos anhängen, Issues sind öffentlich.
+
+## Ein Bier ausgeben
+
+MaiPhoto ist kostenlos, und alles geht auch ohne zu zahlen. Wenn es dir einen Abend Sortieren spart, freue ich mich über ein Bier: [ko-fi.com/thienmai](https://ko-fi.com/thienmai). Das ist freiwillig und schaltet nichts frei.
 
 ## Nutzungsbedingungen und Lizenzen
 
