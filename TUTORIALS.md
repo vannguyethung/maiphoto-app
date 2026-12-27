@@ -15,6 +15,7 @@ Short and drawn, so no real photos are shown. Each one takes 20 to 30 seconds. T
 - [Cut out the best moments](#cut-out-the-best-moments)
 - [Save a photo from a video](#save-a-photo-from-a-video)
 - [Rotate and straighten](#rotate-and-straighten)
+- [See your Lightroom presets](#see-your-lightroom-presets)
 - [Adjust, then hand over to Lightroom](#adjust-then-hand-over-to-lightroom)
 - [Free up disk space](#free-up-disk-space)
 
@@ -83,6 +84,12 @@ Pause the clip on the right frame and press S. MaiPhoto saves it as a JPEG in fu
 Select sideways photos with ⌘-click and choose “Transform” > “Rotate Right”. For a crooked horizon, open the photo and choose “Straighten”. Your originals stay unchanged.
 
 <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/tutorials/transform.mp4"><img src="tutorials/transform.gif" width="720" alt="Rotate and straighten"></a>
+
+## See your Lightroom presets
+
+Mark your presets as favorites in Lightroom Classic, then open a photo and choose “Adjust” > “Presets” > “Set Up”. After that you see every preset on your own photo, and one click applies it to a whole chapter.
+
+<a href="https://github.com/vannguyethung/maiphoto-app/raw/main/tutorials/presets.mp4"><img src="tutorials/presets.gif" width="720" alt="See your Lightroom presets"></a>
 
 ## Adjust, then hand over to Lightroom
 

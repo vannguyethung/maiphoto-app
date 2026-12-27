@@ -20,7 +20,7 @@ No. MaiPhoto keeps your decisions in its own file on this Mac. For Lightroom it 
 
 ### How do I update MaiPhoto?
 
-When there is a new version, it shows up on the home screen. “Install” downloads it, replaces the app and restarts. Your shoots, decisions and settings stay. macOS may ask again whether MaiPhoto can access your folders. The old version is in the Trash.
+When there is a new version, it shows up on the home screen. “Install” downloads it, replaces the app and restarts. Your shoots, decisions and settings stay. macOS may ask again whether MaiPhoto can access your folders.
 
 ### Are rejected photos deleted?
 
@@ -76,13 +76,39 @@ One camera clock was wrong. Open “Photo” > “Match Camera Clocks…”. On 
 
 Start the search in the “People” view, click a person and choose “Show Photos”. If someone appears twice, mark both with ⌘-click and pair them.
 
-### Can I see my Lightroom presets in MaiPhoto?
-
-Yes, the presets you marked as favorites in Lightroom. Open a photo large, click “Adjust”, then “Presets” at the top. The first time, Lightroom works through a few samples, which takes some minutes. After that you see the preview without Lightroom running. It is an approximation. On handover, Lightroom gets the real preset: RAWs either way, JPEGs with the plugin. If a preset contains AI masks, Lightroom offers to update them. Photos you already edited in Lightroom stay as they are.
-
 ### Why can’t I adjust some photos?
 
 Adjustments only work on RAWs. They are not available for JPEG-only photos and for DNG.
+
+## Presets from Lightroom
+
+### Can I see my Lightroom presets in MaiPhoto?
+
+Yes, the presets you marked as favorites in Lightroom Classic. Open a photo large, click “Adjust”, then “Presets” at the top. There you see every preset right on your photo, for RAWs and JPEGs. One click applies it, ⌘Z takes it back. Your originals stay as they are.
+
+### How do I set up the presets?
+
+Mark your presets as favorites in Lightroom. Then click “Set Up” in MaiPhoto under “Adjust” > “Presets”. The very first time, you also create an empty catalog in Lightroom. MaiPhoto shows you the three steps and finds it on its own. After that, Lightroom works through a few samples, about half a minute per preset. You can keep working in the meantime, only Lightroom has to stay open. From then on you don’t need it for the preview.
+
+### Does the setup touch my Lightroom catalog?
+
+No. MaiPhoto works with copies of a few photos in a small catalog of its own. That one is still open in Lightroom afterwards. MaiPhoto tells you and offers a button that opens your own again.
+
+### A preset is missing from the list or grayed out.
+
+MaiPhoto only shows your favorites. In Lightroom’s Develop module, right-click the preset and choose “Add to Favorites”. Back in MaiPhoto, “Set Up” appears for the new preset. The same happens when you change a preset in Lightroom. If one is grayed out for RAWs, its profile is missing on this Mac. You can still use it on JPEGs.
+
+### How do I apply a preset to many photos?
+
+Choose it on one photo, then click “Apply Preset To” below. You can take your selection, the chapter or all photos that aren’t rejected. ⌘Z undoes all of it at once. If you have RAW and JPEG, you decide at the top of the panel which of the two the preset is for.
+
+### Does the photo look the same in Lightroom as in the preview?
+
+Almost. MaiPhoto learns the colors from samples, Lightroom renders the final picture with your real preset. You are most likely to see differences in strong pinks and very bright skies. The preview doesn’t show grain or masks. If a preset contains AI masks, Lightroom offers to update them.
+
+### My preset doesn’t arrive in Lightroom.
+
+For JPEGs it only works with “Automatic with plugin”, which you choose under “Method” when you export. RAWs bring their preset along either way. Photos that are already edited keep their edits, so nothing of yours gets lost. If a photo is already in the catalog, Lightroom doesn’t import it again, so choose the preset there directly.
 
 ## Videos
 

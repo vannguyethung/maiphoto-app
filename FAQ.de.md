@@ -20,7 +20,7 @@ Nein. Deine Entscheidungen speichert MaiPhoto in einer eigenen Datei auf diesem 
 
 ### Wie aktualisiere ich MaiPhoto?
 
-Gibt es eine neue Version, steht sie auf der Startseite. „Installieren“ lädt sie, tauscht die App aus und startet neu. Deine Shootings, Entscheidungen und Einstellungen bleiben. Danach kann macOS noch einmal fragen, ob MaiPhoto auf deine Ordner zugreifen darf. Die alte Version liegt im Papierkorb.
+Gibt es eine neue Version, steht sie auf der Startseite. „Installieren“ lädt sie, tauscht die App aus und startet neu. Deine Shootings, Entscheidungen und Einstellungen bleiben. Danach kann macOS noch einmal fragen, ob MaiPhoto auf deine Ordner zugreifen darf.
 
 ### Werden verworfene Fotos gelöscht?
 
@@ -76,13 +76,39 @@ Dann ging eine Kamerauhr falsch. Öffne „Aufnahme“ > „Kamerauhren abgleich
 
 In der Ansicht „Personen“ die Suche starten, eine Person anklicken und „Fotos zeigen“ wählen. Taucht jemand doppelt auf, beide mit ⌘-Klick markieren und verbinden.
 
-### Kann ich meine Lightroom-Presets schon in MaiPhoto sehen?
-
-Ja, die Presets, die du in Lightroom als Favorit markiert hast. Öffne ein Foto groß, klick auf „Regler“ und dann oben auf „Presets“. Beim ersten Mal rechnet Lightroom ein paar Beispiele, das dauert einige Minuten. Danach siehst du die Vorschau, ohne dass Lightroom läuft. Sie ist eine Annäherung. Bei der Übergabe bekommt Lightroom das echte Preset, RAWs auf jedem Weg, JPEGs mit dem Plugin. Enthält ein Preset KI-Masken, bietet Lightroom an, sie zu aktualisieren. Fotos, die du in Lightroom schon bearbeitet hast, bleiben unverändert.
-
 ### Warum gibt es bei manchen Fotos keine Regler?
 
 Die Regler wirken nur auf RAWs. Bei reinen JPEGs und bei DNG gibt es sie nicht.
+
+## Presets aus Lightroom
+
+### Kann ich meine Lightroom-Presets schon in MaiPhoto sehen?
+
+Ja, die Presets, die du in Lightroom Classic als Favorit markiert hast. Öffne ein Foto groß, klick auf „Regler“ und dann oben auf „Presets“. Jedes Preset siehst du dort direkt an deinem Foto, bei RAWs und bei JPEGs. Ein Klick wendet es an, ⌘Z nimmt es zurück. Deine Originale bleiben, wie sie sind.
+
+### Wie richte ich die Presets ein?
+
+Markiere deine Presets in Lightroom als Favorit. Klick dann in MaiPhoto unter „Regler“ > „Presets“ auf „Einrichten“. Beim allerersten Mal legst du in Lightroom noch einen leeren Katalog an, MaiPhoto zeigt dir die drei Schritte und erkennt ihn von selbst. Danach rechnet Lightroom ein paar Beispiele, etwa eine halbe Minute je Preset. Du kannst solange weiterarbeiten, nur Lightroom muss offen bleiben. Ab dann brauchst du es für die Vorschau nicht mehr.
+
+### Rührt das Einrichten meinen Lightroom-Katalog an?
+
+Nein. MaiPhoto arbeitet mit Kopien weniger Fotos in einem eigenen kleinen Katalog. Der ist danach in Lightroom noch offen. MaiPhoto sagt es dir und bietet einen Knopf an, der deinen eigenen wieder öffnet.
+
+### Ein Preset fehlt in der Liste oder ist grau.
+
+MaiPhoto zeigt nur deine Favoriten. Klick in Lightroom im Entwickeln-Modul mit der rechten Maustaste auf das Preset und wähl „Zu Favoriten hinzufügen“. Zurück in MaiPhoto erscheint „Einrichten“ für das neue Preset. Dasselbe passiert, wenn du ein Preset in Lightroom änderst. Ist eins bei RAWs grau, fehlt auf diesem Mac das Profil dazu. Bei JPEGs kannst du es trotzdem nehmen.
+
+### Wie wende ich ein Preset auf viele Fotos an?
+
+Wähl es bei einem Foto aus und klick darunter auf „Preset übertragen auf“. Du kannst deine Auswahl, das Kapitel oder alle nicht verworfenen Fotos nehmen. ⌘Z macht alles auf einmal rückgängig. Hast du RAW und JPEG, bestimmst du oben in der Spalte, für welches von beiden das Preset gilt.
+
+### Sieht das Foto in Lightroom genauso aus wie die Vorschau?
+
+Fast. MaiPhoto lernt die Farben aus Beispielen, Lightroom rechnet das endgültige Bild mit deinem echten Preset. Am ehesten siehst du Unterschiede bei kräftigem Pink und sehr hellem Himmel. Körnung und Masken zeigt die Vorschau nicht. Enthält ein Preset KI-Masken, bietet Lightroom an, sie zu aktualisieren.
+
+### Mein Preset kommt in Lightroom nicht an.
+
+Bei JPEGs geht es nur mit „Automatisch mit Plugin“, das wählst du beim Exportieren unter „Weg“. RAWs bringen ihr Preset auf beiden Wegen mit. Fotos, die schon bearbeitet sind, behalten ihre Bearbeitung, damit nichts von dir verloren geht. Steht ein Foto schon im Katalog, importiert Lightroom es nicht noch einmal, dann wähl das Preset dort direkt.
 
 ## Videos
 
