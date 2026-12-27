@@ -31,19 +31,23 @@ Switch between **Photos** and **Videos** at the top of the window, or see both t
 
 Fix a photo that is too dark without leaving MaiPhoto: white balance, exposure, contrast, highlights, shadows, whites and blacks for RAW photos, plus straightening. Your settings carry over to Lightroom Classic together with stars, colors and keywords, and you can keep working on them there. Lightroom renders RAW files a little differently, so the picture will look close but not identical.
 
+## Your Lightroom presets, right in the preview
+
+MaiPhoto finds the presets you marked as favorites in Lightroom Classic and shows them on your own photos, RAW and JPEG. Choose one, apply it to more photos, and it goes to Lightroom together with your selection. Setting it up takes a few minutes with Lightroom open, after that the preview works without it. The preview comes close to the final picture but is not identical.
+
 ## And also
 
 - **Import:** copies from the card and verifies every copy by checksum. Nothing on the card is deleted.
 - **Cull with the keyboard:** keep, reject, stars, colors. Every key can be changed, ⌘Z undoes a decision.
 - **Suggest a selection:** puts together a ready-made set for each chapter with the reasons, by how generous it should be or for a number you choose.
-- **Compare faces:** shows every face of a series side by side, so you see who blinked in which photo.
+- **Compare faces:** switch from whole photos to faces. MaiPhoto shows every face of a series side by side, so you see who blinked in which photo.
 - **Rotate photos and videos:** many at once if you like, the original stays as it is.
 - **Stills:** saves a frame from a clip as a JPEG in full resolution.
 - **Your taste:** learns from finished shoots if you want it to, and only uses it when its suggestions really match your picks better.
 - **Statistics:** series and what you keep of them, focus by camera and lens, tilted photos, storage and time saved.
 - **Free up disk space:** shows for every past shoot how much space unused RAWs take, and moves them to the Trash after you have seen them.
 - **People and chapters:** finds everyone who appears in your photos, splits the day into chapters and shows where your selection has gaps.
-- **Swipe on the iPhone:** choose in the browser on your own Wi-Fi, without an app and protected by a password.
+- **Swipe on the iPhone:** choose, straighten and rotate in the browser on your own Wi-Fi, without an app and protected by a password.
 - **JPEG copies:** with presets, logo and copyright.
 - **Light and dark, English and German.**
 
@@ -89,7 +93,7 @@ shasum -a 256 -c MaiPhoto-*-mac.zip.sha256
 
 ## Updates
 
-MaiPhoto asks GitHub at launch and then once a day whether there is a new version, and shows it on the start page. “What’s New” lists the changes since your version, “Install” downloads it, checks that it is genuine, replaces the app and restarts. Your shoots, decisions and settings are kept, and the old version goes to the Trash. macOS may ask once more for access to your folders.
+MaiPhoto asks GitHub at launch and then once a day whether there is a new version, and shows it on the start page. “What’s New” lists the changes since your version, “Install” downloads it, checks that it is genuine, replaces the app and restarts. Your shoots, decisions and settings are kept, and the old version is removed. macOS may ask once more for access to your folders.
 
 Versions 0.1.0 and 0.2.0 can’t do this yet. Download the ZIP once more, quit MaiPhoto and replace the old app.
 
@@ -104,7 +108,7 @@ You can also check by hand in the MaiPhoto menu, or turn the automatic check off
 
 ## Questions and bugs
 
-The [video tutorials](TUTORIALS.md) show the most important features step by step, and many answers are in the [FAQ](FAQ.md). For anything else, please open an [issue](https://github.com/vannguyethung/maiphoto-app/issues). Don’t attach private photos, issues are public.
+The [video tutorials](TUTORIALS.md) show the most important features step by step, and many answers are in the [FAQ](FAQ.md). You can also send feedback from the Help menu in the app, with an error log that contains no photos, file names or folders. For anything else, please open an [issue](https://github.com/vannguyethung/maiphoto-app/issues). Don’t attach private photos, issues are public.
 
 ## Buy me a beer
 

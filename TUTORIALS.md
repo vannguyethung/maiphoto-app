@@ -38,7 +38,7 @@ Click “iPhone” above the grid, share what you see, scan the code, enter the 
 
 ## Find the group photo where nobody blinks
 
-Open a photo from the series and click “Compare in Series”. Every column is a photo, every row a person. Red means closed eyes.
+Open a photo from the series and click “Compare Faces”. Every column is a photo, every row a person. Red means closed eyes.
 
 <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/tutorials/faces.mp4"><img src="tutorials/faces.gif" width="720" alt="Find the group photo where nobody blinks"></a>
 

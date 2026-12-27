@@ -31,19 +31,23 @@ Oben im Fenster wechselst du zwischen **Fotos** und **Videos** oder siehst beide
 
 Ein zu dunkles Foto hellst du direkt in MaiPhoto auf: Weißabgleich, Belichtung, Kontrast, Lichter, Tiefen, Weiß und Schwarz für RAW-Fotos, dazu Begradigen. Die Werte gehen zusammen mit Sternen, Farben und Stichwörtern an Lightroom Classic, dort kannst du sie weiter bearbeiten. Lightroom entwickelt RAW-Dateien etwas anders, das Bild sieht also ähnlich aus, aber nicht genau gleich.
 
+## Deine Lightroom-Presets gleich in der Vorschau
+
+MaiPhoto findet die Presets, die du in Lightroom Classic als Favorit markiert hast, und zeigt sie an deinen eigenen Fotos, RAW und JPEG. Du wählst eins aus, überträgst es auf weitere Fotos, und mit deiner Auswahl geht es an Lightroom. Das Einrichten dauert ein paar Minuten, dabei ist Lightroom offen, danach geht die Vorschau ohne. Sie kommt dem fertigen Bild nahe, ist aber nicht genau gleich.
+
 ## Und außerdem
 
 - **Einlesen:** kopiert von der Speicherkarte und vergleicht jede Kopie per Prüfsumme. Auf der Karte wird nichts gelöscht.
 - **Sichten mit der Tastatur:** behalten, verwerfen, Sterne, Farben. Alle Tasten lassen sich ändern, ⌘Z nimmt eine Entscheidung zurück.
 - **Auswahl vorschlagen:** stellt für jedes Kapitel ein fertiges Set mit Begründungen zusammen, nach Umfang oder für eine gewünschte Anzahl.
-- **Gesichter vergleichen:** zeigt alle Gesichter einer Serie nebeneinander. Du siehst, wer auf welchem Bild die Augen zu hat.
+- **Gesichter vergleichen:** Schalte von ganzen Fotos auf Gesichter um. MaiPhoto zeigt alle Gesichter einer Serie nebeneinander. Du siehst, wer auf welchem Bild die Augen zu hat.
 - **Fotos und Videos drehen:** auch viele auf einmal, das Original bleibt, wie es ist.
 - **Standbild:** sichert ein Bild aus einem Clip als JPEG in voller Auflösung.
 - **Geschmack:** lernt auf Wunsch aus fertig sortierten Shootings und nutzt es nur, wenn die Vorschläge damit wirklich besser treffen.
 - **Statistik:** Serien und was davon bleibt, Fokus je Kamera und Objektiv, schiefe Fotos, Speicherplatz und gesparte Zeit.
 - **Speicher freigeben:** zeigt für jedes alte Shooting, wie viel Platz nicht gebrauchte RAWs belegen, und legt sie nach deiner Durchsicht in den Papierkorb.
 - **Personen und Kapitel:** findet alle, die auf deinen Fotos sind, teilt den Tag in Kapitel und zeigt, wo in der Auswahl etwas fehlt.
-- **Auf dem iPhone wischen:** Auswahl im eigenen WLAN über den Browser, ohne App und mit Passwort geschützt.
+- **Auf dem iPhone wischen:** Auswahl, Begradigen und Drehen im eigenen WLAN über den Browser, ohne App und mit Passwort geschützt.
 - **JPEG-Kopien:** mit Vorlagen, Logo und Copyright.
 - **Hell und dunkel, Englisch und Deutsch.**
 
@@ -87,7 +91,7 @@ shasum -a 256 -c MaiPhoto-*-mac.zip.sha256
 
 ## Updates
 
-MaiPhoto fragt beim Start und danach einmal am Tag bei GitHub, ob es eine neue Version gibt, und zeigt sie auf der Startseite an. „Was ist neu“ listet die Änderungen seit deiner Version, „Installieren“ lädt sie, prüft die Echtheit, tauscht die App aus und startet neu. Shootings, Entscheidungen und Einstellungen bleiben erhalten, die alte Version liegt im Papierkorb. Danach kann macOS noch einmal nach dem Zugriff auf Ordner fragen.
+MaiPhoto fragt beim Start und danach einmal am Tag bei GitHub, ob es eine neue Version gibt, und zeigt sie auf der Startseite an. „Was ist neu“ listet die Änderungen seit deiner Version, „Installieren“ lädt sie, prüft die Echtheit, tauscht die App aus und startet neu. Shootings, Entscheidungen und Einstellungen bleiben erhalten, die alte Version wird entfernt. Danach kann macOS noch einmal nach dem Zugriff auf Ordner fragen.
 
 Die Versionen 0.1.0 und 0.2.0 können das noch nicht. Lade dafür noch einmal die ZIP, beende MaiPhoto und ersetze die alte App.
 
@@ -102,7 +106,7 @@ Von Hand: „MaiPhoto“ > „Nach Updates suchen …“. Abschalten: in den Ein
 
 ## Fragen und Fehler
 
-Die [Video-Anleitungen](TUTORIALS.md) zeigen die wichtigsten Funktionen Schritt für Schritt, viele Antworten stehen in den [häufigen Fragen](FAQ.de.md). Alles andere gern als [Issue](https://github.com/vannguyethung/maiphoto-app/issues). Bitte keine privaten Fotos anhängen, Issues sind öffentlich.
+Die [Video-Anleitungen](TUTORIALS.md) zeigen die wichtigsten Funktionen Schritt für Schritt, viele Antworten stehen in den [häufigen Fragen](FAQ.de.md). Feedback geht auch in der App über das Menü „Hilfe“, mit einem Fehlerprotokoll ohne Fotos, Dateinamen und Ordner. Alles andere gern als [Issue](https://github.com/vannguyethung/maiphoto-app/issues). Bitte keine privaten Fotos anhängen, Issues sind öffentlich.
 
 ## Ein Bier ausgeben
 

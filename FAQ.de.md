@@ -58,7 +58,7 @@ Ja. Sobald alle Fotos bewertet sind, klick in der Ansicht „Fotos“ auf „Aus
 
 ### Auf welchem Gruppenfoto haben alle die Augen offen?
 
-Öffne ein Foto der Serie groß und klick rechts unter „Gesichter“ auf „In der Serie vergleichen“. Jede Spalte ist ein Foto, jede Zeile eine Person. Rot heißt Augen zu, orange vielleicht zu. Darüber steht, wie viele die Augen offen haben, und du kannst gleich behalten oder verwerfen. Sehr kleine oder weggedrehte Gesichter kann MaiPhoto nicht beurteilen.
+Öffne ein Foto der Serie groß und klick rechts unter „Gesichter“ auf „Gesichter vergleichen“. Jede Spalte ist ein Foto, jede Zeile eine Person. Rot heißt Augen zu, orange vielleicht zu. Darüber steht, wie viele die Augen offen haben, und du kannst gleich behalten oder verwerfen. Oben wechselst du zwischen den Gesichtern und den ganzen Bildern. Sehr kleine oder weggedrehte Gesichter kann MaiPhoto nicht beurteilen.
 
 ### Kann MaiPhoto lernen, welche Fotos mir gefallen?
 
@@ -75,6 +75,10 @@ Dann ging eine Kamerauhr falsch. Öffne „Aufnahme“ > „Kamerauhren abgleich
 ### Wie finde ich alle Fotos einer Person?
 
 In der Ansicht „Personen“ die Suche starten, eine Person anklicken und „Fotos zeigen“ wählen. Taucht jemand doppelt auf, beide mit ⌘-Klick markieren und verbinden.
+
+### Kann ich meine Lightroom-Presets schon in MaiPhoto sehen?
+
+Ja, die Presets, die du in Lightroom als Favorit markiert hast. Öffne ein Foto groß, klick auf „Regler“ und dann oben auf „Presets“. Beim ersten Mal rechnet Lightroom ein paar Beispiele, das dauert einige Minuten. Danach siehst du die Vorschau, ohne dass Lightroom läuft. Sie ist eine Annäherung. Bei der Übergabe bekommt Lightroom das echte Preset, RAWs auf jedem Weg, JPEGs mit dem Plugin. Enthält ein Preset KI-Masken, bietet Lightroom an, sie zu aktualisieren. Fotos, die du in Lightroom schon bearbeitet hast, bleiben unverändert.
 
 ### Warum gibt es bei manchen Fotos keine Regler?
 
@@ -107,6 +111,10 @@ Nur behaltene Clips: ihre Ausschnitte oder, wenn es keine gibt, der ganze Clip.
 ### Brauche ich eine App auf dem iPhone?
 
 Nein. Am Mac „iPhone“ klicken, die Aufnahmen freigeben, den Code mit der iPhone-Kamera scannen und das Passwort eingeben, das am Mac steht.
+
+### Kann ich auf dem iPhone auch begradigen und drehen?
+
+Ja. Tipp beim Foto oben rechts auf das Symbol mit den zwei Winkeln. Schieb den Regler, bis es gerade steht, oder dreh das Bild in Vierteln, und tipp auf „Fertig“. Am Mac kommt es genauso an. Videos lassen sich nur drehen. Bei Freigaben aus einer älteren Fassung fehlt das Symbol, dann gib die Aufnahmen neu frei.
 
 ### Das iPhone lädt nicht.
 

@@ -58,7 +58,7 @@ Yes. Once all photos are rated, click “Suggest Selection” in the “Photos�
 
 ### Which group photo has everyone’s eyes open?
 
-Open a photo from the series and click “Compare in Series” under “Faces” on the right. Each column is a photo, each row a person. Red means eyes closed, orange maybe closed. Above them you see how many have their eyes open, and you can keep or reject right there. MaiPhoto can’t judge faces that are very small or turned away.
+Open a photo from the series and click “Compare Faces” under “Faces” on the right. Each column is a photo, each row a person. Red means eyes closed, orange maybe closed. Above them you see how many have their eyes open, and you can keep or reject right there. At the top you switch between the faces and the whole pictures. MaiPhoto can’t judge faces that are very small or turned away.
 
 ### Can MaiPhoto learn which photos I like?
 
@@ -75,6 +75,10 @@ One camera clock was wrong. Open “Photo” > “Match Camera Clocks…”. On 
 ### How do I find all photos of one person?
 
 Start the search in the “People” view, click a person and choose “Show Photos”. If someone appears twice, mark both with ⌘-click and pair them.
+
+### Can I see my Lightroom presets in MaiPhoto?
+
+Yes, the presets you marked as favorites in Lightroom. Open a photo large, click “Adjust”, then “Presets” at the top. The first time, Lightroom works through a few samples, which takes some minutes. After that you see the preview without Lightroom running. It is an approximation. On handover, Lightroom gets the real preset: RAWs either way, JPEGs with the plugin. If a preset contains AI masks, Lightroom offers to update them. Photos you already edited in Lightroom stay as they are.
 
 ### Why can’t I adjust some photos?
 
@@ -107,6 +111,10 @@ Only kept clips: their cuts or, if there are none, the whole clip.
 ### Do I need an app on the iPhone?
 
 No. Click “iPhone” on the Mac, share the shots, scan the code with the iPhone camera and enter the password shown on the Mac.
+
+### Can I straighten and rotate on the iPhone, too?
+
+Yes. Tap the icon with the two corners at the top right of the photo. Move the slider until it is level, or rotate in quarter turns, then tap “Done”. It arrives on the Mac the same way. Videos can only be rotated. The icon is missing in shares from an older version, so share those shots again.
 
 ### The iPhone doesn’t load.
 
