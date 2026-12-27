@@ -108,7 +108,7 @@ You can also check by hand in the MaiPhoto menu, or turn the automatic check off
 
 ## Questions and bugs
 
-The [video tutorials](TUTORIALS.md) show the most important features step by step, and many answers are in the [FAQ](FAQ.md). You can also send feedback from the Help menu in the app, with an error log that contains no photos, file names or folders. For anything else, please open an [issue](https://github.com/vannguyethung/maiphoto-app/issues). Don’t attach private photos, issues are public.
+The [video tutorials](TUTORIALS.md) show the most important features step by step, and many answers are in the [FAQ](FAQ.md). You can also send feedback from the Help menu in the app, with an error log that contains no photos, file names or folders. For anything else, write to [MaiPhoto.App@gmail.com](mailto:MaiPhoto.App@gmail.com) or open an [issue](https://github.com/vannguyethung/maiphoto-app/issues). Don’t attach private photos to issues, they are public.
 
 ## Buy me a beer
 

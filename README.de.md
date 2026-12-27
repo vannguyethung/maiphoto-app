@@ -106,7 +106,7 @@ Von Hand: „MaiPhoto“ > „Nach Updates suchen …“. Abschalten: in den Ein
 
 ## Fragen und Fehler
 
-Die [Video-Anleitungen](TUTORIALS.md) zeigen die wichtigsten Funktionen Schritt für Schritt, viele Antworten stehen in den [häufigen Fragen](FAQ.de.md). Feedback geht auch in der App über das Menü „Hilfe“, mit einem Fehlerprotokoll ohne Fotos, Dateinamen und Ordner. Alles andere gern als [Issue](https://github.com/vannguyethung/maiphoto-app/issues). Bitte keine privaten Fotos anhängen, Issues sind öffentlich.
+Die [Video-Anleitungen](TUTORIALS.md) zeigen die wichtigsten Funktionen Schritt für Schritt, viele Antworten stehen in den [häufigen Fragen](FAQ.de.md). Feedback geht auch in der App über das Menü „Hilfe“, mit einem Fehlerprotokoll ohne Fotos, Dateinamen und Ordner. Alles andere gern per E-Mail an [MaiPhoto.App@gmail.com](mailto:MaiPhoto.App@gmail.com) oder als [Issue](https://github.com/vannguyethung/maiphoto-app/issues). An Issues bitte keine privaten Fotos anhängen, sie sind öffentlich.
 
 ## Ein Bier ausgeben
 
