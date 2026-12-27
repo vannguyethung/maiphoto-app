@@ -5,8 +5,8 @@
 A native Mac app for sorting photos **and videos** after a shoot. Import the card, keep or reject, adjust exposure and color, then hand your selection to Lightroom or DaVinci Resolve. Everything runs on your Mac, with no account and no cloud.
 
 <p align="center">
-  <img src="maiphoto-video.gif" width="300" alt="Short film: photo and video mode, importing a card, culling, focus check, best moments in a clip, swiping on the iPhone, adjusting exposure, Lightroom"><br>
-  <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/maiphoto.mp4">Download with voice and music (MP4, 4.7 MB)</a>
+  <img src="maiphoto-video.gif" width="300" alt="Short film: photo and video mode, importing a card, culling, comparing faces in a group photo, focus check, a suggested selection, best moments in a clip, saving a still, swiping on the iPhone, adjusting exposure, Lightroom"><br>
+  <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/maiphoto.mp4">Download with voice and music (MP4, 7.1 MB)</a>
 </p>
 
 **[Download MaiPhoto](https://github.com/vannguyethung/maiphoto-app/releases/latest)** for Macs with Apple silicon, macOS 14 or newer.
@@ -33,6 +33,13 @@ Fix a photo that is too dark without leaving MaiPhoto: white balance, exposure, 
 
 - **Import:** copies from the card and verifies every copy by checksum. Nothing on the card is deleted.
 - **Cull with the keyboard:** keep, reject, stars, colors. Every key can be changed, ⌘Z undoes a decision.
+- **Suggest a selection:** puts together a ready-made set for each chapter with the reasons, by how generous it should be or for a number you choose.
+- **Compare faces:** shows every face of a series side by side, so you see who blinked in which photo.
+- **Rotate photos and videos:** many at once if you like, the original stays as it is.
+- **Stills:** saves a frame from a clip as a JPEG in full resolution.
+- **Your taste:** learns from finished shoots if you want it to, and only uses it when its suggestions really match your picks better.
+- **Statistics:** series and what you keep of them, focus by camera and lens, tilted photos, storage and time saved.
+- **Free up disk space:** shows for every past shoot how much space unused RAWs take, and moves them to the Trash after you have seen them.
 - **People and chapters:** finds everyone who appears in your photos, splits the day into chapters and shows where your selection has gaps.
 - **Swipe on the iPhone:** choose in the browser on your own Wi-Fi, without an app and protected by a password.
 - **JPEG copies:** with presets, logo and copyright.
@@ -40,7 +47,7 @@ Fix a photo that is too dark without leaving MaiPhoto: white balance, exposure, 
 
 The app only makes suggestions. You decide.
 
-Your originals stay unchanged. The only exception is “Free Up Space”, which moves RAW files you don’t need to the Trash when you tell it to.
+Your originals stay unchanged. The only exception is “Free Up Disk Space”, which moves RAW files you don’t need to the Trash when you tell it to.
 
 ## Requirements
 
@@ -55,7 +62,8 @@ Formats: RAF, CR2, CR3, NEF, ARW, ORF, RW2, DNG, JPEG, HEIF, TIFF, MOV and MP4. 
 1. Download `MaiPhoto-…-mac.zip` from [Releases](https://github.com/vannguyethung/maiphoto-app/releases/latest) and double-click it.
 2. Drag `MaiPhoto.app` into your Applications folder.
 3. Open it and allow it once, see below.
-4. macOS asks for permission the first time MaiPhoto opens a folder or an external drive.
+4. Read the [terms of use](TERMS.md) at first launch and agree to them. Without that, the app can’t be used.
+5. macOS asks for permission the first time MaiPhoto opens a folder or an external drive.
 
 Or just give Claude this Repository and tell it to install it for you. 
 
@@ -96,7 +104,9 @@ You can also check by hand in the MaiPhoto menu, or turn the automatic check off
 
 The [video tutorials](TUTORIALS.md) show the most important features step by step, and many answers are in the [FAQ](FAQ.md). For anything else, please open an [issue](https://github.com/vannguyethung/maiphoto-app/issues). Don’t attach private photos, issues are public.
 
-## Licenses
+## Terms of use and licenses
+
+MaiPhoto is free. The [terms of use](TERMS.md) apply, please read them before you download it. Most important: keep your own complete backup of your photos and videos.
 
 The components used are listed in [LICENSES.md](LICENSES.md). MaiPhoto itself is not open source, all rights reserved.
 

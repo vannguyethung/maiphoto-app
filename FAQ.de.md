@@ -16,7 +16,7 @@ Nein. MaiPhoto braucht einen Mac mit Apple-Chip (M1 oder neuer) und macOS 14 ode
 
 ### Verändert MaiPhoto meine Originale?
 
-Nein. Deine Entscheidungen speichert MaiPhoto in einer eigenen Datei auf diesem Mac. Für Lightroom schreibt es Sterne, Farben, Stichwörter und Regler in kleine XMP-Dateien neben den RAWs. Nur „Speicher freigeben …“ bewegt Originale, und zwar in den Papierkorb und erst, wenn du es bestätigst.
+Nein. Deine Entscheidungen speichert MaiPhoto in einer eigenen Datei auf diesem Mac. Für Lightroom schreibt es Sterne, Farben, Stichwörter und Regler in kleine XMP-Dateien neben den RAWs. Nur „Speicher freigeben“ bewegt Originale, und zwar in den Papierkorb und erst, wenn du es bestätigst.
 
 ### Wie aktualisiere ich MaiPhoto?
 
@@ -24,11 +24,11 @@ Gibt es eine neue Version, steht sie auf der Startseite. „Installieren“ läd
 
 ### Werden verworfene Fotos gelöscht?
 
-Nicht von selbst. „Verworfen“ ist nur eine Markierung, und ⌘Z nimmt sie zurück. Erst „Speicher freigeben …“ legt verworfene RAWs in den Papierkorb, und nur, wenn du es bestätigst.
+Nicht von selbst. „Verworfen“ ist nur eine Markierung, und ⌘Z nimmt sie zurück. Erst „Speicher freigeben“ legt verworfene RAWs in den Papierkorb, und nur, wenn du es bestätigst.
 
 ### Gehen meine Fotos ins Internet?
 
-Nein. Auch Gesichter vergleicht MaiPhoto nur auf diesem Mac. Ins Internet geht nur die Frage nach einer neuen Version, und die kannst du in den Einstellungen abschalten.
+Nein. Auch Gesichter vergleicht MaiPhoto nur auf diesem Mac. Ins Internet gehen nur die Frage nach einer neuen Version, die du in den Einstellungen abschalten kannst, und ihr Download, wenn du sie installierst.
 
 ### Ich habe den Ordner verschoben. Was jetzt?
 
@@ -38,15 +38,35 @@ Nein. Auch Gesichter vergleicht MaiPhoto nur auf diesem Mac. Ins Internet geht n
 
 ### Warum sehe ich RAW und JPEG nur als ein Foto?
 
-Sie gehören zur selben Aufnahme, deshalb entscheidest du nur einmal. Ist ein Paar falsch verbunden, trennst du es in der Ansicht „Zuordnung“.
+Sie gehören zur selben Aufnahme, deshalb entscheidest du nur einmal. Ist ein Paar falsch verbunden, trennst du es unter „Darstellung > Zuordnung“.
 
 ### Warum steht bei einem Foto kein Fokus?
 
 Bei dunklen Bildern ohne Gesicht oder mit sehr kleinen Gesichtern wäre die Angabe geraten. Dann lässt MaiPhoto sie weg.
 
-### Wie komme ich auf 40 Fotos fürs Album?
+### Ein Foto oder Video steht auf der Seite. Kann ich es drehen?
 
-Klick in der Ansicht „Fotos“ auf „Zielmenge …“, gib die Zahl ein und klick auf „Vorschlagen“. Das geht, sobald alle Fotos bewertet sind. MaiPhoto verteilt die Vorschläge über den ganzen Tag. Gibt es zu wenig brauchbare Fotos, werden es weniger. Behalten wird erst etwas, wenn du „Vorgeschlagene behalten …“ wählst.
+Ja, im Menü „Transformieren“ unter dem Bild oder mit den Tasten A (links) und D (rechts), wenn du sie nicht geändert hast. Im Raster dreht das alle ausgewählten auf einmal. Das Original bleibt, wie es ist. Kopien und ausgegebene Videos sind gedreht. RAWs geben die Drehung beim ersten Import an Lightroom weiter, wenn neben ihnen noch keine Bearbeitung liegt. JPEGs und DNGs drehst du dort selbst, Clips in DaVinci Resolve ebenso.
+
+### Was sind Kapitel, und muss ich sie selbst anlegen?
+
+Ein Kapitel ist ein Teil des Tages, etwa Trauung oder Feier. Klick über den Fotos auf das Buch und dann auf „Vorschlagen“. MaiPhoto teilt das Shooting dort, wo lange nicht fotografiert wurde oder die Bilder sich deutlich ändern. Was darauf zu sehen ist, erkennt es nicht, deshalb gibst du den Kapiteln selbst Namen. Grenzen kannst du verschieben und eigene Kapitel anlegen. Kapitel helfen beim Filtern, beim Vorschlagen einer Auswahl und beim Lückencheck. Ohne sie geht alles andere genauso.
+
+### Kann MaiPhoto mir eine fertige Auswahl vorschlagen, zum Beispiel 40 Fotos fürs Album?
+
+Ja. Sobald alle Fotos bewertet sind, klick in der Ansicht „Fotos“ auf „Auswahl vorschlagen“. Wähle Knapp, Mittel, Großzügig oder „Eigene Anzahl“ und gib die Zahl ein. Schon behaltene Fotos zählen mit. MaiPhoto verteilt die Auswahl auf deine Kapitel und zeigt darunter die nächstbesten Fotos. Ein Klick nimmt ein Foto heraus oder dazu. Behalten wird erst, wenn du es bestätigst. Die Auswahl richtet sich nach Schärfe, Augen und Aufnahmequalität. Welcher Moment dir wichtig ist, kann MaiPhoto nicht wissen.
+
+### Auf welchem Gruppenfoto haben alle die Augen offen?
+
+Öffne ein Foto der Serie groß und klick rechts unter „Gesichter“ auf „In der Serie vergleichen“. Jede Spalte ist ein Foto, jede Zeile eine Person. Rot heißt Augen zu, orange vielleicht zu. Darüber steht, wie viele die Augen offen haben, und du kannst gleich behalten oder verwerfen. Sehr kleine oder weggedrehte Gesichter kann MaiPhoto nicht beurteilen.
+
+### Kann MaiPhoto lernen, welche Fotos mir gefallen?
+
+Ja, wenn du es willst. Hak in den Einstellungen unter „Geschmack“ mindestens drei Shootings an, die du fertig sortiert hast. MaiPhoto prüft dann, ob es deine Auswahl damit besser trifft. Nur dann richtet sich „Auswahl vorschlagen“ danach. Es lernt aus Merkmalen wie Schärfe, Licht, Augen und Zahl der Personen. Warum dir ein Moment wichtig ist, erkennt es nicht. Alles bleibt auf deinem Mac.
+
+### Wie kommt die gesparte Zeit in der Statistik zustande?
+
+MaiPhoto zählt die gesichteten Fotos, nimmt sie mal den Sekunden, die du je Foto ohne die App ansetzt, und zieht deine echte Zeit ab. Voreingestellt sind vorsichtige 4 Sekunden. Genauer wird es, wenn du einmal stoppst, wie lange du für 50 Fotos von Hand brauchst, und den Schnitt einträgst. Pausen über zwei Minuten zählen nicht, ebenso Fotos, die du mit einem Klick für viele auf einmal entscheidest.
 
 ### Die Bilder zweier Kameras stehen in falscher Reihenfolge.
 
@@ -70,6 +90,10 @@ Sehr kurze Clips bekommen keinen Vorschlag, ebenso Clips, die fast ganz brauchba
 
 Öffne den Clip groß und zieh die Griffe am Anfang und Ende der Leiste. Oder drück beim Abspielen die Tasten für Anfang und Ende, ab Werk I und O. Behalte den Clip danach, sonst fehlt er beim Ausgeben. Das Original bleibt ganz.
 
+### Kann ich ein Bild aus einem Video als Foto sichern?
+
+Ja. Öffne den Clip groß, halte an der Stelle an und klick auf „Standbild“ oder drück die Taste dafür, ab Werk S. Beim ersten Mal fragt MaiPhoto nach dem Ordner. Das Foto hat die volle Auflösung des Clips, trägt die Aufnahmezeit und zeigt auch Drehung und LUT, wenn du sie siehst. Mehr Details als im Video gibt es nicht: Aus 4K werden etwa 8 Megapixel.
+
 ### Meine Clips sehen grau und flau aus.
 
 Das ist Log-Material. Klick unter dem Clip auf „LUT“ und füge die LUT deiner Kamera hinzu. Das ändert nur die Ansicht, nicht den Clip.
@@ -82,7 +106,7 @@ Nur behaltene Clips: ihre Ausschnitte oder, wenn es keine gibt, der ganze Clip.
 
 ### Brauche ich eine App auf dem iPhone?
 
-Nein. Am Mac „iPhone …“ klicken, die Aufnahmen freigeben, den Code mit der iPhone-Kamera scannen und das Passwort eingeben, das am Mac steht.
+Nein. Am Mac „iPhone“ klicken, die Aufnahmen freigeben, den Code mit der iPhone-Kamera scannen und das Passwort eingeben, das am Mac steht.
 
 ### Das iPhone lädt nicht.
 
@@ -104,4 +128,4 @@ Schließ dort andere offene Fenster und übergib noch einmal. Im Importfenster �
 
 ### Wie schaffe ich Platz auf der Festplatte?
 
-Wähle in der Ansicht „Fotos“ „Ablage“ > „Speicher freigeben …“. MaiPhoto legt RAWs in den Papierkorb, die du verworfen hast oder von denen nur das JPEG bleiben soll. Frei wird der Platz erst, wenn du den Papierkorb leerst. Bis dahin holt „Zurücklegen …“ alles zurück.
+Klick links auf „Speicher freigeben“. Dort siehst du für jedes Shooting, wie viel möglich ist, und mit „Durchsehen“ jede einzelne Datei. MaiPhoto legt RAWs in den Papierkorb, die du verworfen hast oder von denen nur das JPEG bleiben soll. Frei wird der Platz erst, wenn du den Papierkorb leerst. Bis dahin holt „Zurücklegen“ alles zurück.

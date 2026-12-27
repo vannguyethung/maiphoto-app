@@ -5,8 +5,8 @@
 Mac-App zum Aussortieren von Fotos **und Videos** nach einem Shooting. Karte einlesen, behalten oder verwerfen, Belichtung und Farbe anpassen, Auswahl an Lightroom oder DaVinci Resolve übergeben. Alles läuft auf dem eigenen Mac, ohne Konto und ohne Cloud.
 
 <p align="center">
-  <img src="maiphoto-video.gif" width="300" alt="Kurzer Film auf Englisch: Foto- und Video-Modus, Karte einlesen, aussortieren, Fokus-Check, beste Stellen im Clip, auf dem iPhone wischen, Belichtung anpassen, Lightroom"><br>
-  <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/maiphoto.mp4">Mit Stimme und Musik herunterladen (MP4, 4,7 MB, Englisch)</a>
+  <img src="maiphoto-video.gif" width="300" alt="Kurzer Film auf Englisch: Foto- und Video-Modus, Karte einlesen, aussortieren, Gesichter im Gruppenfoto vergleichen, Fokus-Check, Auswahl vorschlagen, beste Stellen im Clip, Standbild sichern, auf dem iPhone wischen, Belichtung anpassen, Lightroom"><br>
+  <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/maiphoto.mp4">Mit Stimme und Musik herunterladen (MP4, 7,1 MB, Englisch)</a>
 </p>
 
 **[MaiPhoto herunterladen](https://github.com/vannguyethung/maiphoto-app/releases/latest)** für Macs mit Apple-Chip ab macOS 14.
@@ -33,6 +33,13 @@ Ein zu dunkles Foto hellst du direkt in MaiPhoto auf: Weißabgleich, Belichtung,
 
 - **Einlesen:** kopiert von der Speicherkarte und vergleicht jede Kopie per Prüfsumme. Auf der Karte wird nichts gelöscht.
 - **Sichten mit der Tastatur:** behalten, verwerfen, Sterne, Farben. Alle Tasten lassen sich ändern, ⌘Z nimmt eine Entscheidung zurück.
+- **Auswahl vorschlagen:** stellt für jedes Kapitel ein fertiges Set mit Begründungen zusammen, nach Umfang oder für eine gewünschte Anzahl.
+- **Gesichter vergleichen:** zeigt alle Gesichter einer Serie nebeneinander. Du siehst, wer auf welchem Bild die Augen zu hat.
+- **Fotos und Videos drehen:** auch viele auf einmal, das Original bleibt, wie es ist.
+- **Standbild:** sichert ein Bild aus einem Clip als JPEG in voller Auflösung.
+- **Geschmack:** lernt auf Wunsch aus fertig sortierten Shootings und nutzt es nur, wenn die Vorschläge damit wirklich besser treffen.
+- **Statistik:** Serien und was davon bleibt, Fokus je Kamera und Objektiv, schiefe Fotos, Speicherplatz und gesparte Zeit.
+- **Speicher freigeben:** zeigt für jedes alte Shooting, wie viel Platz nicht gebrauchte RAWs belegen, und legt sie nach deiner Durchsicht in den Papierkorb.
 - **Personen und Kapitel:** findet alle, die auf deinen Fotos sind, teilt den Tag in Kapitel und zeigt, wo in der Auswahl etwas fehlt.
 - **Auf dem iPhone wischen:** Auswahl im eigenen WLAN über den Browser, ohne App und mit Passwort geschützt.
 - **JPEG-Kopien:** mit Vorlagen, Logo und Copyright.
@@ -55,7 +62,8 @@ Formate: RAF, CR2, CR3, NEF, ARW, ORF, RW2, DNG, JPEG, HEIF, TIFF, MOV und MP4. 
 1. `MaiPhoto-…-mac.zip` unter [Releases](https://github.com/vannguyethung/maiphoto-app/releases/latest) laden und doppelklicken.
 2. `MaiPhoto.app` in den Ordner „Programme“ ziehen.
 3. Öffnen und einmal freigeben, siehe unten.
-4. Beim ersten Zugriff auf Ordner oder externe Laufwerke fragt macOS um Erlaubnis.
+4. Beim ersten Start die [Nutzungsbedingungen](TERMS.de.md) lesen und zustimmen. Ohne Zustimmung lässt sich die App nicht nutzen.
+5. Beim ersten Zugriff auf Ordner oder externe Laufwerke fragt macOS um Erlaubnis.
 
 ### Beim ersten Öffnen freigeben
 
@@ -94,7 +102,9 @@ Von Hand: „MaiPhoto“ > „Nach Updates suchen …“. Abschalten: in den Ein
 
 Die [Video-Anleitungen](TUTORIALS.md) zeigen die wichtigsten Funktionen Schritt für Schritt, viele Antworten stehen in den [häufigen Fragen](FAQ.de.md). Alles andere gern als [Issue](https://github.com/vannguyethung/maiphoto-app/issues). Bitte keine privaten Fotos anhängen, Issues sind öffentlich.
 
-## Lizenzen
+## Nutzungsbedingungen und Lizenzen
+
+MaiPhoto ist kostenlos. Es gelten die [Nutzungsbedingungen](TERMS.de.md), bitte lies sie vor dem Herunterladen. Das Wichtigste: Behalte immer eine eigene, vollständige Sicherung deiner Fotos und Videos.
 
 Verwendete Bestandteile stehen in [LICENSES.md](LICENSES.md). MaiPhoto selbst ist nicht quelloffen, alle Rechte vorbehalten.
 
