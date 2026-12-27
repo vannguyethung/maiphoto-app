@@ -34,10 +34,6 @@ Nein. Auch Gesichter vergleicht MaiPhoto nur auf diesem Mac. Ins Internet geht n
 
 Öffne das Shooting und wähle „Ablage“ > „Ordner dieses Shootings ändern …“. Liegen die Fotos auf einem Laufwerk, schließ es zuerst an.
 
-### Wie bekomme ich eine neue Version?
-
-Die Startseite zeigt sie an. „Was ist neu“ nennt die Änderungen, „Herunterladen“ öffnet den Browser. Danach MaiPhoto beenden und die alte App im Ordner „Programme“ ersetzen. Shootings und Entscheidungen bleiben.
-
 ## Fotos aussortieren
 
 ### Warum sehe ich RAW und JPEG nur als ein Foto?

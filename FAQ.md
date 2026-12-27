@@ -34,10 +34,6 @@ No. Faces are compared only on this Mac, too. The only thing that goes online is
 
 Open the shoot and choose “File” > “Change Folders of This Shoot…”. If the photos are on a drive, connect it first.
 
-### How do I get a new version?
-
-The start page tells you. “What’s New” lists the changes, “Download” opens your browser. Then quit MaiPhoto and replace the old app in your Applications folder. Your shoots and decisions are kept.
-
 ## Culling photos
 
 ### Why do RAW and JPEG show up as one photo?
