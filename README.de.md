@@ -48,7 +48,7 @@ MaiPhoto findet die Presets, die du in Lightroom Classic als Favorit markiert ha
 - **Statistik:** Serien und was davon bleibt, Fokus je Kamera und Objektiv, schiefe Fotos, Speicherplatz und gesparte Zeit.
 - **Speicher freigeben:** zeigt für jedes alte Shooting, wie viel Platz nicht gebrauchte RAWs belegen, und legt sie nach deiner Durchsicht in den Papierkorb.
 - **Personen und Kapitel:** gruppiert die Gesichter auf deinen Fotos nach Personen, du kannst das Ergebnis korrigieren, teilt den Tag in Kapitel und zeigt, wo in der Auswahl etwas fehlt.
-- **Auf dem iPhone wischen:** Auswahl, Begradigen und Drehen im eigenen WLAN über den Browser, ohne App und mit Passwort geschützt.
+- **Auf dem iPhone wischen:** Auswahl, Einschätzung zu jedem Foto, Begradigen mit einem Tipp und Drehen im eigenen WLAN über den Browser, ohne App und mit Passwort geschützt.
 - **JPEG-Kopien:** mit Vorlagen, Logo und Copyright.
 - **Hell und dunkel, Englisch und Deutsch.**
 

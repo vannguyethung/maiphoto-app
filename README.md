@@ -48,7 +48,7 @@ MaiPhoto finds the presets you marked as favorites in Lightroom Classic and show
 - **Statistics:** series and what you keep of them, focus by camera and lens, tilted photos, storage and time saved.
 - **Free up disk space:** shows for every past shoot how much space unused RAWs take, and moves them to the Trash after you have seen them.
 - **People and chapters:** groups the faces in your photos by person and lets you correct the result, splits the day into chapters and shows where your selection has gaps.
-- **Swipe on the iPhone:** choose, straighten and rotate in the browser on your own Wi-Fi, without an app and protected by a password.
+- **Swipe on the iPhone:** choose, see what MaiPhoto thinks of each photo, straighten with one tap and rotate, all in the browser on your own Wi-Fi, without an app and protected by a password.
 - **JPEG copies:** with presets, logo and copyright.
 - **Light and dark, English and German.**
 

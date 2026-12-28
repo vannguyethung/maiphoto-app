@@ -36,7 +36,7 @@ Open the shoot and choose “File” > “Change Folders of This Shoot…”. If
 
 ### How do I organize my shoots?
 
-Drag them into the order you want on the left. Create a heading such as “Weddings” with “File” > “New Heading…” and drag the shoots under it. If you delete a heading, its shoots stay.
+Drag them into the order you want on the left. Create a heading such as “Weddings” with the plus next to “Shoots” and drag the shoots under it. If you delete a heading, its shoots stay.
 
 ### How do I remove a shoot from MaiPhoto?
 
@@ -172,7 +172,7 @@ No. Click “iPhone” on the Mac, share the shots, scan the code with the iPhon
 
 ### Can I straighten and rotate on the iPhone, too?
 
-Yes. Tap the icon with the two corners at the top right of the photo. Move the slider until it is level, or rotate in quarter turns, then tap “Done”. It arrives on the Mac the same way. Videos can only be rotated. The icon is missing in shares from an older version, so share those shots again.
+Yes. If a photo is crooked, “Auto” with the angle appears at the top right: one tap straightens it. To set it yourself, use the icon with the two corners above it. Move the slider until it is level, or rotate in quarter turns, then tap “Done”. It arrives on the Mac the same way. Videos can only be rotated. The icon is missing in shares from an older version, so share those shots again.
 
 ### The iPhone doesn’t load.
 

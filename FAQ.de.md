@@ -36,7 +36,7 @@ Nein. Auch Gesichter vergleicht MaiPhoto nur auf diesem Mac. Von selbst geht nur
 
 ### Wie ordne ich meine Shootings?
 
-Zieh sie links in die Reihenfolge, die du willst. Eine Überschrift wie „Hochzeit“ legst du über „Ablage“ > „Neue Überschrift …“ an und ziehst die Shootings darunter. Löschst du eine Überschrift, bleiben ihre Shootings erhalten.
+Zieh sie links in die Reihenfolge, die du willst. Eine Überschrift wie „Hochzeit“ legst du mit dem Plus neben „Shootings“ an und ziehst die Shootings darunter. Löschst du eine Überschrift, bleiben ihre Shootings erhalten.
 
 ### Wie entferne ich ein Shooting aus MaiPhoto?
 
@@ -172,7 +172,7 @@ Nein. Am Mac „iPhone“ klicken, die Aufnahmen freigeben, den Code mit der iPh
 
 ### Kann ich auf dem iPhone auch begradigen und drehen?
 
-Ja. Tipp beim Foto oben rechts auf das Symbol mit den zwei Winkeln. Schieb den Regler, bis es gerade steht, oder dreh das Bild in Vierteln, und tipp auf „Fertig“. Am Mac kommt es genauso an. Videos lassen sich nur drehen. Bei Freigaben aus einer älteren Fassung fehlt das Symbol, dann gib die Aufnahmen neu frei.
+Ja. Ist ein Foto schief, steht oben rechts „Auto“ mit dem Winkel: Ein Tipp richtet es gerade. Selbst einstellen geht mit dem Symbol mit den zwei Winkeln darüber. Schieb den Regler, bis es gerade steht, oder dreh das Bild in Vierteln, und tipp auf „Fertig“. Am Mac kommt es genauso an. Videos lassen sich nur drehen. Bei Freigaben aus einer älteren Fassung fehlt das Symbol, dann gib die Aufnahmen neu frei.
 
 ### Das iPhone lädt nicht.
 
