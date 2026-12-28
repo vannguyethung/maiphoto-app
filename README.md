@@ -6,7 +6,7 @@ A native Mac app for sorting photos **and videos** after a shoot. Import the car
 
 <p align="center">
   <img src="maiphoto-video.gif" width="300" alt="Short film: photo and video mode, importing a card, culling, comparing faces in a group photo, focus check, a suggested selection, best moments in a clip, saving a still, swiping on the iPhone, adjusting exposure, Lightroom"><br>
-  <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/maiphoto.mp4">Download with voice and music (MP4, 7.1 MB)</a>
+  <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/maiphoto.mp4">Download with voice and music (MP4, 7.2 MB)</a>
 </p>
 
 **[Download MaiPhoto](https://github.com/vannguyethung/maiphoto-app/releases/latest)** for Macs with Apple silicon, macOS 14 or newer.
@@ -41,16 +41,16 @@ MaiPhoto finds the presets you marked as favorites in Lightroom Classic and show
 - **Cull with the keyboard:** keep, reject, stars, colors. Every key can be changed, ⌘Z undoes a decision.
 - **Suggest a selection:** puts together a ready-made set for each chapter with the reasons, by how generous it should be or for a number you choose.
 - **Compare faces:** switch from whole photos to faces. MaiPhoto shows every face of a series side by side, so you see who blinked in which photo.
-- **Your own order:** put your shoots under headings such as “Weddings” and drag them into place.
+- **Your own order:** put your shoots under headings such as “Weddings” and drag them into place. From 15 shoots on, a search field finds them by name.
 - **Rotate photos and videos:** many at once if you like, the original stays as it is.
 - **Stills:** saves a frame from a clip as a JPEG in full resolution.
 - **Your taste:** learns from finished shoots if you want it to, and only uses it when its suggestions really match your picks better.
 - **Statistics:** series and what you keep of them, focus by camera and lens, tilted photos, storage and time saved.
 - **Delete a shot:** ⌘⌫ moves RAW and JPEG, or a video, to the Trash together. MaiPhoto asks first, ⌘Z brings everything back.
-- **Free up disk space:** shows for every past shoot how much space unused RAWs take, and moves them to the Trash after you have seen them.
+- **Free up disk space:** shows for every past shoot how much space unused RAWs take, and moves them to the Trash after you have seen them. It can also clear the small pictures MaiPhoto keeps for people search and previews.
 - **People and chapters:** groups the faces in your photos by person and lets you correct the result, splits the day into chapters and shows where your selection has gaps.
 - **Swipe on the iPhone:** choose, see what MaiPhoto thinks of each photo, straighten with one tap and rotate, all in the browser on your own Wi-Fi, without an app and protected by a password.
-- **JPEG copies:** with presets, logo and copyright.
+- **JPEG copies:** with saved settings, logo and copyright, in several sizes at once if you like.
 - **Light and dark, English and German.**
 
 The app only makes suggestions. You decide.
@@ -61,7 +61,7 @@ Your originals stay unchanged. MaiPhoto only moves them when you tell it to, and
 
 - Mac with Apple silicon (M1 or newer)
 - macOS 14 or newer
-- about 300 MB of space
+- about 350 MB of space
 
 Formats: RAF, CR2, CR3, NEF, ARW, ORF, RW2, DNG, JPEG, HEIF, TIFF, MOV and MP4. Tested most thoroughly with the Fujifilm X100VI. Drone clips are recognized by the markings DJI writes into its files. This has not been tested with real drone footage yet.
 
@@ -73,7 +73,7 @@ Formats: RAF, CR2, CR3, NEF, ARW, ORF, RW2, DNG, JPEG, HEIF, TIFF, MOV and MP4. 
 4. Read the [terms of use](TERMS.md) at first launch and agree to them. Without that, the app can’t be used.
 5. macOS asks for permission the first time MaiPhoto opens a folder or an external drive.
 
-Or just give Claude this Repository and tell it to install it for you. 
+Or just give Claude this repository and tell it to install it for you.
 
 ### Allow it the first time
 
@@ -110,7 +110,7 @@ You can also check by hand in the MaiPhoto menu, or turn the automatic check off
 
 ## Questions and bugs
 
-The [video tutorials](TUTORIALS.md) show the most important features step by step, and many answers are in the [FAQ](FAQ.md). You can also send feedback from the Help menu in the app, with an error log that contains no photos, file names or folders. For anything else, write to [MaiPhoto.App@gmail.com](mailto:MaiPhoto.App@gmail.com) or open an [issue](https://github.com/vannguyethung/maiphoto-app/issues). Don’t attach private photos to issues, they are public.
+The [video tutorials](TUTORIALS.md) show the most important features step by step. They are in the app, too, under “Tutorials” in the sidebar. Many answers are in the [FAQ](FAQ.md). You can also send feedback from the Help menu in the app, with an error log that contains no photos, file names or folders. For anything else, write to [MaiPhoto.App@gmail.com](mailto:MaiPhoto.App@gmail.com) or open an [issue](https://github.com/vannguyethung/maiphoto-app/issues). Don’t attach private photos to issues, they are public.
 
 ## Buy me a beer
 

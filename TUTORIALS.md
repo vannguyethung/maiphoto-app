@@ -2,11 +2,12 @@
 
 [Back to MaiPhoto](README.md) · [FAQ](FAQ.md)
 
-Short and drawn, so no real photos are shown. Each one takes 20 to 30 seconds. The previews on this page are silent: click one to download the video with a voice-over.
+Short and drawn, so no real photos are shown. Each one takes less than 30 seconds. You also find them in the app, under “Tutorials” in the sidebar. The previews on this page are silent: click one to download the video with a voice-over.
 
 - [Your first shoot](#your-first-shoot)
 - [Two cameras, one timeline](#two-cameras-one-timeline)
 - [Choose on your iPhone](#choose-on-your-iphone)
+- [Find the best photo of a series](#find-the-best-photo-of-a-series)
 - [Find the group photo where nobody blinks](#find-the-group-photo-where-nobody-blinks)
 - [Find everyone in your photos](#find-everyone-in-your-photos)
 - [Let MaiPhoto suggest a selection](#let-maiphoto-suggest-a-selection)
@@ -17,6 +18,7 @@ Short and drawn, so no real photos are shown. Each one takes 20 to 30 seconds. T
 - [Rotate and straighten](#rotate-and-straighten)
 - [See your Lightroom presets](#see-your-lightroom-presets)
 - [Adjust, then hand over to Lightroom](#adjust-then-hand-over-to-lightroom)
+- [JPEGs for clients and the web](#jpegs-for-clients-and-the-web)
 - [Free up disk space](#free-up-disk-space)
 
 ## Your first shoot
@@ -37,6 +39,12 @@ Click “iPhone” above the grid, share what you see, scan the code, enter the 
 
 <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/tutorials/iphone.mp4"><img src="tutorials/iphone.gif" width="720" alt="Choose on your iPhone"></a>
 
+## Find the best photo of a series
+
+Click one of several similar shots and open “Compare” to see the whole series side by side. Click the best one, then “Keep”. The down arrow goes on.
+
+<a href="https://github.com/vannguyethung/maiphoto-app/raw/main/tutorials/best-of-series.mp4"><img src="tutorials/best-of-series.gif" width="720" alt="Find the best photo of a series"></a>
+
 ## Find the group photo where nobody blinks
 
 Open a photo from the series and click “Compare Faces”. Every column is a photo, every row a person. Red means closed eyes.
@@ -45,7 +53,7 @@ Open a photo from the series and click “Compare Faces”. Every column is a ph
 
 ## Find everyone in your photos
 
-Start the search in “People”, add names, pair duplicates and show every photo of one person.
+Start the search in “People”, add names, merge duplicates and show every photo of one person.
 
 <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/tutorials/people.mp4"><img src="tutorials/people.gif" width="720" alt="Find everyone in your photos"></a>
 
@@ -69,13 +77,13 @@ Add the LUT for your camera. Only the view changes, never your clip.
 
 ## Cut out the best moments
 
-MaiPhoto marks the best parts of longer clips with dashed lines. “Suggestion” or W cuts them out, then drag an edge to fine-tune. Keep the clip before you export.
+MaiPhoto marks the best parts of longer clips with dashed lines. “Suggestion” cuts them out, then drag an edge to fine-tune. Keep the clip before you export.
 
 <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/tutorials/best-moments.mp4"><img src="tutorials/best-moments.gif" width="720" alt="Cut out the best moments"></a>
 
 ## Save a photo from a video
 
-Pause the clip on the right frame and press P. MaiPhoto saves it as a JPEG in full resolution, and your clip stays as it is. The video still shows S, the key used up to version 0.5.7.
+Pause the clip on the right frame and click “Still”. MaiPhoto saves it as a JPEG in full resolution, and your clip stays as it is.
 
 <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/tutorials/still.mp4"><img src="tutorials/still.gif" width="720" alt="Save a photo from a video"></a>
 
@@ -93,9 +101,15 @@ Mark your presets as favorites in Lightroom Classic, then open a photo and choos
 
 ## Adjust, then hand over to Lightroom
 
-Move the sliders first, then click “Export”, “Lightroom” and “Send to Lightroom”. The photos arrive in Lightroom Classic on their own.
+Move the sliders first, then click “Export”, “Lightroom” and “Send to Lightroom”. The photos arrive there on their own.
 
 <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/tutorials/lightroom.mp4"><img src="tutorials/lightroom.gif" width="720" alt="Adjust, then hand over to Lightroom"></a>
+
+## JPEGs for clients and the web
+
+Click “Export”, open “More Options” and tick “Several versions at once”. Full size for clients and a small version for the web are already ticked. Each one gets its own folder.
+
+<a href="https://github.com/vannguyethung/maiphoto-app/raw/main/tutorials/jpeg-copies.mp4"><img src="tutorials/jpeg-copies.gif" width="720" alt="JPEGs for clients and the web"></a>
 
 ## Free up disk space
 

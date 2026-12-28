@@ -82,7 +82,7 @@ A chapter is one part of the day, such as the ceremony or the party. Click the b
 
 ### Can MaiPhoto suggest a finished selection, say 40 photos for an album?
 
-Yes. Once all photos are rated, click “Suggest Selection” in the “Photos” view. Choose Tight, Medium, Generous or “My Number” and enter the number. Photos you already kept count too. MaiPhoto spreads the selection over your chapters and shows the next best photos below. One click takes a photo out or adds it. Nothing is kept until you confirm. The selection goes by sharpness, eyes and capture quality. MaiPhoto cannot know which moment matters to you.
+Yes. Once MaiPhoto has analyzed all photos, click “Suggest Selection” in the “Photos” view. Choose Tight, Medium, Generous or “My Number” and enter the number. Photos you already kept count too. MaiPhoto spreads the selection over your chapters and shows the next best photos below. One click takes a photo out or adds it. Nothing is kept until you confirm. The selection goes by sharpness, eyes and capture quality. MaiPhoto cannot know which moment matters to you.
 
 ### Which group photo has everyone’s eyes open?
 
@@ -102,7 +102,7 @@ One camera clock was wrong. Open “Photo” > “Match Camera Clocks…”. On 
 
 ### How do I find all photos of one person?
 
-Start the search in the “People” view, click a person and choose “Show Photos”. If someone appears twice, mark both with ⌘-click and pair them.
+Start the search in the “People” view, click a person and choose “Show Photos”. If someone appears twice, mark both with ⌘-click and choose “Merge”.
 
 ### Why can’t I adjust some photos?
 
@@ -206,4 +206,4 @@ By default Lightroom adds the photos without this window. If you chose the impor
 
 ### How do I free up disk space?
 
-Click “Free Up Disk Space” on the left. It shows how much is possible for each shoot, and “Review” shows every single file. MaiPhoto moves RAWs to the Trash that you rejected or where only the JPEG should stay. The space is only freed once you empty the Trash. Until then “Put Back” returns everything.
+Click “Free Up Disk Space” on the left. It shows how much is possible for each shoot, and “Review” shows every single file. MaiPhoto moves RAWs to the Trash that you rejected or where only the JPEG should stay. To keep only the JPEG of a photo, keep the photo and then choose “Photo” > “Keep JPEG Only”. The space is only freed once you empty the Trash. Until then “Put Back” returns everything. For more space on your Mac, clear the “Cache” further down on that page: MaiPhoto creates those pictures again when it needs them.

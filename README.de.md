@@ -6,7 +6,7 @@ Mac-App zum Aussortieren von Fotos **und Videos** nach einem Shooting. Karte ein
 
 <p align="center">
   <img src="maiphoto-video.gif" width="300" alt="Kurzer Film auf Englisch: Foto- und Video-Modus, Karte einlesen, aussortieren, Gesichter im Gruppenfoto vergleichen, Fokus-Check, Auswahl vorschlagen, beste Stellen im Clip, Standbild sichern, auf dem iPhone wischen, Belichtung anpassen, Lightroom"><br>
-  <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/maiphoto.mp4">Mit Stimme und Musik herunterladen (MP4, 7,1 MB, Englisch)</a>
+  <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/maiphoto.mp4">Mit Stimme und Musik herunterladen (MP4, 7,2 MB, Englisch)</a>
 </p>
 
 **[MaiPhoto herunterladen](https://github.com/vannguyethung/maiphoto-app/releases/latest)** für Macs mit Apple-Chip ab macOS 14.
@@ -41,16 +41,16 @@ MaiPhoto findet die Presets, die du in Lightroom Classic als Favorit markiert ha
 - **Sichten mit der Tastatur:** behalten, verwerfen, Sterne, Farben. Alle Tasten lassen sich ändern, ⌘Z nimmt eine Entscheidung zurück.
 - **Auswahl vorschlagen:** stellt für jedes Kapitel ein fertiges Set mit Begründungen zusammen, nach Umfang oder für eine gewünschte Anzahl.
 - **Gesichter vergleichen:** Schalte von ganzen Fotos auf Gesichter um. MaiPhoto zeigt alle Gesichter einer Serie nebeneinander. Du siehst, wer auf welchem Bild die Augen zu hat.
-- **Eigene Ordnung:** Shootings unter Überschriften wie „Hochzeit“ sammeln und in die gewünschte Reihenfolge ziehen.
+- **Eigene Ordnung:** Shootings unter Überschriften wie „Hochzeit“ sammeln und in die gewünschte Reihenfolge ziehen. Ab 15 Shootings findet ein Suchfeld sie nach Namen.
 - **Fotos und Videos drehen:** auch viele auf einmal, das Original bleibt, wie es ist.
 - **Standbild:** sichert ein Bild aus einem Clip als JPEG in voller Auflösung.
 - **Geschmack:** lernt auf Wunsch aus fertig sortierten Shootings und nutzt es nur, wenn die Vorschläge damit wirklich besser treffen.
 - **Statistik:** Serien und was davon bleibt, Fokus je Kamera und Objektiv, schiefe Fotos, Speicherplatz und gesparte Zeit.
 - **Aufnahmen löschen:** ⌘⌫ legt RAW und JPEG oder ein Video zusammen in den Papierkorb. MaiPhoto fragt vorher, ⌘Z holt alles zurück.
-- **Speicher freigeben:** zeigt für jedes alte Shooting, wie viel Platz nicht gebrauchte RAWs belegen, und legt sie nach deiner Durchsicht in den Papierkorb.
+- **Speicher freigeben:** zeigt für jedes alte Shooting, wie viel Platz nicht gebrauchte RAWs belegen, und legt sie nach deiner Durchsicht in den Papierkorb. Auch die kleinen Bilder für Personensuche und Vorschau lassen sich dort leeren.
 - **Personen und Kapitel:** gruppiert die Gesichter auf deinen Fotos nach Personen, du kannst das Ergebnis korrigieren, teilt den Tag in Kapitel und zeigt, wo in der Auswahl etwas fehlt.
 - **Auf dem iPhone wischen:** Auswahl, Einschätzung zu jedem Foto, Begradigen mit einem Tipp und Drehen im eigenen WLAN über den Browser, ohne App und mit Passwort geschützt.
-- **JPEG-Kopien:** mit Vorlagen, Logo und Copyright.
+- **JPEG-Kopien:** mit Vorlagen, Logo und Copyright, auf Wunsch in mehreren Größen auf einmal.
 - **Hell und dunkel, Englisch und Deutsch.**
 
 Die App macht nur Vorschläge. Entscheiden tust du.
@@ -61,7 +61,7 @@ Originale bleiben unverändert. MaiPhoto bewegt sie nur auf deinen Befehl und nu
 
 - Mac mit Apple-Chip (M1 oder neuer)
 - macOS 14 oder neuer
-- rund 300 MB Platz
+- rund 350 MB Platz
 
 Formate: RAF, CR2, CR3, NEF, ARW, ORF, RW2, DNG, JPEG, HEIF, TIFF, MOV und MP4. Am gründlichsten getestet ist die Fujifilm X100VI. Drohnenclips erkennt MaiPhoto an den Angaben, die DJI in seine Dateien schreibt. Mit echten Drohnenclips ist das noch nicht geprüft.
 
@@ -72,6 +72,8 @@ Formate: RAF, CR2, CR3, NEF, ARW, ORF, RW2, DNG, JPEG, HEIF, TIFF, MOV und MP4. 
 3. Öffnen und einmal freigeben, siehe unten.
 4. Beim ersten Start die [Nutzungsbedingungen](TERMS.de.md) lesen und zustimmen. Ohne Zustimmung lässt sich die App nicht nutzen.
 5. Beim ersten Zugriff auf Ordner oder externe Laufwerke fragt macOS um Erlaubnis.
+
+Oder gib Claude einfach dieses Repository und sag, dass es die App für dich installieren soll.
 
 ### Beim ersten Öffnen freigeben
 
@@ -108,7 +110,7 @@ Von Hand: „MaiPhoto“ > „Nach Updates suchen …“. Abschalten: in den Ein
 
 ## Fragen und Fehler
 
-Die [Video-Anleitungen](TUTORIALS.md) zeigen die wichtigsten Funktionen Schritt für Schritt, viele Antworten stehen in den [häufigen Fragen](FAQ.de.md). Feedback geht auch in der App über das Menü „Hilfe“, mit einem Fehlerprotokoll ohne Fotos, Dateinamen und Ordner. Alles andere gern per E-Mail an [MaiPhoto.App@gmail.com](mailto:MaiPhoto.App@gmail.com) oder als [Issue](https://github.com/vannguyethung/maiphoto-app/issues). An Issues bitte keine privaten Fotos anhängen, sie sind öffentlich.
+Die [Video-Anleitungen](TUTORIALS.md) zeigen die wichtigsten Funktionen Schritt für Schritt, du findest sie auch in der App links unter „Tutorials“. Viele Antworten stehen in den [häufigen Fragen](FAQ.de.md). Feedback geht auch in der App über das Menü „Hilfe“, mit einem Fehlerprotokoll ohne Fotos, Dateinamen und Ordner. Alles andere gern per E-Mail an [MaiPhoto.App@gmail.com](mailto:MaiPhoto.App@gmail.com) oder als [Issue](https://github.com/vannguyethung/maiphoto-app/issues). An Issues bitte keine privaten Fotos anhängen, sie sind öffentlich.
 
 ## Ein Bier ausgeben
 

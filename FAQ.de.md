@@ -102,7 +102,7 @@ Dann ging eine Kamerauhr falsch. Öffne „Aufnahme“ > „Kamerauhren abgleich
 
 ### Wie finde ich alle Fotos einer Person?
 
-In der Ansicht „Personen“ die Suche starten, eine Person anklicken und „Fotos zeigen“ wählen. Taucht jemand doppelt auf, beide mit ⌘-Klick markieren und verbinden.
+In der Ansicht „Personen“ die Suche starten, eine Person anklicken und „Fotos zeigen“ wählen. Taucht jemand doppelt auf, beide mit ⌘-Klick markieren und zusammenlegen.
 
 ### Warum gibt es bei manchen Fotos keine Regler?
 
@@ -206,4 +206,4 @@ Ab Werk fügt Lightroom die Fotos ohne dieses Fenster hinzu. Hast du unter „We
 
 ### Wie schaffe ich Platz auf der Festplatte?
 
-Klick links auf „Speicher freigeben“. Dort siehst du für jedes Shooting, wie viel möglich ist, und mit „Durchsehen“ jede einzelne Datei. MaiPhoto legt RAWs in den Papierkorb, die du verworfen hast oder von denen nur das JPEG bleiben soll. Frei wird der Platz erst, wenn du den Papierkorb leerst. Bis dahin holt „Zurücklegen“ alles zurück.
+Klick links auf „Speicher freigeben“. Dort siehst du für jedes Shooting, wie viel möglich ist, und mit „Durchsehen“ jede einzelne Datei. MaiPhoto legt RAWs in den Papierkorb, die du verworfen hast oder von denen nur das JPEG bleiben soll. Soll von einem Foto nur das JPEG bleiben, behalte es und wähl dann „Aufnahme“ > „Nur JPEG behalten“. Frei wird der Platz erst, wenn du den Papierkorb leerst. Bis dahin holt „Zurücklegen“ alles zurück. Mehr Platz auf dem Mac schafft dort unten „Zwischenspeicher“: MaiPhoto erstellt diese Bilder bei Bedarf neu.
