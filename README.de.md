@@ -6,7 +6,7 @@ Mac-App zum Aussortieren von Fotos **und Videos** nach einem Shooting. Karte ein
 
 <p align="center">
   <img src="maiphoto-video.gif" width="300" alt="Kurzer Film auf Englisch: Foto- und Video-Modus, Karte einlesen, aussortieren, Gesichter im Gruppenfoto vergleichen, Fokus-Check, Auswahl vorschlagen, beste Stellen im Clip, Standbild sichern, auf dem iPhone wischen, Belichtung anpassen, Lightroom"><br>
-  <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/maiphoto.mp4">Mit Stimme und Musik herunterladen (MP4, 7,2 MB, Englisch)</a>
+  <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/maiphoto.mp4">Mit Stimme und Musik herunterladen (MP4, 7,7 MB, Englisch)</a>
 </p>
 
 **[MaiPhoto herunterladen](https://github.com/vannguyethung/maiphoto-app/releases/latest)** für Macs mit Apple-Chip ab macOS 14.
