@@ -16,11 +16,15 @@ Nein. MaiPhoto braucht einen Mac mit Apple-Chip (M1 oder neuer) und macOS 14 ode
 
 ### Verändert MaiPhoto meine Originale?
 
-Nein. Deine Entscheidungen speichert MaiPhoto in einer eigenen Datei auf diesem Mac. Für Lightroom schreibt es Sterne, Farben, Stichwörter und Regler in kleine XMP-Dateien neben den RAWs. Nur „Speicher freigeben“ bewegt Originale, und zwar in den Papierkorb und erst, wenn du es bestätigst.
+Nein. Deine Entscheidungen speichert MaiPhoto in einer eigenen Datei auf diesem Mac. Für Lightroom schreibt es Sterne, Farben, Stichwörter und Regler in kleine XMP-Dateien neben den RAWs. Originale bewegt MaiPhoto nur, wenn du sie selbst löschst oder „Speicher freigeben“ bestätigst, und dann immer in den Papierkorb.
 
 ### Wie aktualisiere ich MaiPhoto?
 
 Gibt es eine neue Version, steht sie auf der Startseite. „Installieren“ lädt sie, tauscht die App aus und startet neu. Deine Shootings, Entscheidungen und Einstellungen bleiben. Danach kann macOS noch einmal fragen, ob MaiPhoto auf deine Ordner zugreifen darf.
+
+### Wie lösche ich ein Foto oder Video?
+
+Wähl es aus und drück ⌘⌫, oder klick unten auf den Papierkorb. RAW, JPEG und XMP-Datei gehen zusammen in den Papierkorb deines Macs. MaiPhoto fragt beim ersten Mal, danach erst wieder, wenn du das Shooting neu öffnest. ⌘Z holt die Dateien zurück, später geht das über „Ablage“ > „Zurücklegen …“, solange der Papierkorb nicht geleert ist.
 
 ### Werden verworfene Fotos gelöscht?
 
@@ -70,7 +74,7 @@ Deutlich verwackelte ja. Sie stehen dann auf „Prüfen“ und werden nicht vorg
 
 ### Ein Foto oder Video steht auf der Seite. Kann ich es drehen?
 
-Ja, im Menü „Transformieren“ unter dem Bild oder mit den Tasten A (links) und D (rechts), wenn du sie nicht geändert hast. Im Raster dreht das alle ausgewählten auf einmal. Das Original bleibt, wie es ist. Kopien und ausgegebene Videos sind gedreht. RAWs geben die Drehung beim ersten Import an Lightroom weiter, wenn neben ihnen noch keine Bearbeitung liegt. JPEGs und DNGs drehst du dort selbst, Clips in DaVinci Resolve ebenso.
+Ja, im Menü „Transformieren“ unter dem Bild oder mit den Tasten Komma (links) und Punkt (rechts), wenn du sie nicht geändert hast. Im Raster dreht das alle ausgewählten auf einmal. Das Original bleibt, wie es ist. Kopien und ausgegebene Videos sind gedreht. RAWs geben die Drehung beim ersten Import an Lightroom weiter, wenn neben ihnen noch keine Bearbeitung liegt. JPEGs und DNGs drehst du dort selbst, Clips in DaVinci Resolve ebenso.
 
 ### Was sind Kapitel, und muss ich sie selbst anlegen?
 
@@ -154,7 +158,7 @@ Sehr kurze Clips bekommen keinen Vorschlag, ebenso Clips, die fast ganz brauchba
 
 ### Kann ich ein Bild aus einem Video als Foto sichern?
 
-Ja. Öffne den Clip groß, halte an der Stelle an und klick auf „Standbild“ oder drück die Taste dafür, ab Werk S. Beim ersten Mal fragt MaiPhoto nach dem Ordner. Das Foto hat die volle Auflösung des Clips, trägt die Aufnahmezeit und zeigt auch Drehung und LUT, wenn du sie siehst. Mehr Details als im Video gibt es nicht: Aus 4K werden etwa 8 Megapixel.
+Ja. Öffne den Clip groß, halte an der Stelle an und klick auf „Standbild“ oder drück die Taste dafür, ab Werk P. Beim ersten Mal fragt MaiPhoto nach dem Ordner. Das Foto hat die volle Auflösung des Clips, trägt die Aufnahmezeit und zeigt auch Drehung und LUT, wenn du sie siehst. Mehr Details als im Video gibt es nicht: Aus 4K werden etwa 8 Megapixel.
 
 ### Meine Clips sehen grau und flau aus.
 
@@ -173,6 +177,10 @@ Nein. Am Mac „iPhone“ klicken, die Aufnahmen freigeben, den Code mit der iPh
 ### Kann ich auf dem iPhone auch begradigen und drehen?
 
 Ja. Ist ein Foto schief, steht oben rechts „Auto“ mit dem Winkel: Ein Tipp richtet es gerade. Selbst einstellen geht mit dem Symbol mit den zwei Winkeln darüber. Schieb den Regler, bis es gerade steht, oder dreh das Bild in Vierteln, und tipp auf „Fertig“. Am Mac kommt es genauso an. Videos lassen sich nur drehen. Bei Freigaben aus einer älteren Fassung fehlt das Symbol, dann gib die Aufnahmen neu frei.
+
+### Wie sehe ich das Foto auf dem iPhone größer?
+
+Der Knopf mit den vier Ecken im Foto blendet alles andere aus, gewischt wird wie sonst. Die Adressleiste gehört zum Browser. Sie verschwindet, wenn du dort „Teilen“ und „Zum Home-Bildschirm“ antippst und MaiPhoto über das neue Symbol öffnest. Das Passwort fragt es dort noch einmal.
 
 ### Das iPhone lädt nicht.
 

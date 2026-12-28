@@ -75,7 +75,7 @@ MaiPhoto marks the best parts of longer clips with dashed lines. â€œSuggestionâ€
 
 ## Save a photo from a video
 
-Pause the clip on the right frame and press S. MaiPhoto saves it as a JPEG in full resolution, and your clip stays as it is.
+Pause the clip on the right frame and press P. MaiPhoto saves it as a JPEG in full resolution, and your clip stays as it is. The video still shows S, the key used up to version 0.5.7.
 
 <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/tutorials/still.mp4"><img src="tutorials/still.gif" width="720" alt="Save a photo from a video"></a>
 

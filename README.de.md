@@ -46,6 +46,7 @@ MaiPhoto findet die Presets, die du in Lightroom Classic als Favorit markiert ha
 - **Standbild:** sichert ein Bild aus einem Clip als JPEG in voller Auflösung.
 - **Geschmack:** lernt auf Wunsch aus fertig sortierten Shootings und nutzt es nur, wenn die Vorschläge damit wirklich besser treffen.
 - **Statistik:** Serien und was davon bleibt, Fokus je Kamera und Objektiv, schiefe Fotos, Speicherplatz und gesparte Zeit.
+- **Aufnahmen löschen:** ⌘⌫ legt RAW und JPEG oder ein Video zusammen in den Papierkorb. MaiPhoto fragt vorher, ⌘Z holt alles zurück.
 - **Speicher freigeben:** zeigt für jedes alte Shooting, wie viel Platz nicht gebrauchte RAWs belegen, und legt sie nach deiner Durchsicht in den Papierkorb.
 - **Personen und Kapitel:** gruppiert die Gesichter auf deinen Fotos nach Personen, du kannst das Ergebnis korrigieren, teilt den Tag in Kapitel und zeigt, wo in der Auswahl etwas fehlt.
 - **Auf dem iPhone wischen:** Auswahl, Einschätzung zu jedem Foto, Begradigen mit einem Tipp und Drehen im eigenen WLAN über den Browser, ohne App und mit Passwort geschützt.
@@ -54,7 +55,7 @@ MaiPhoto findet die Presets, die du in Lightroom Classic als Favorit markiert ha
 
 Die App macht nur Vorschläge. Entscheiden tust du.
 
-Originale bleiben unverändert. Einzige Ausnahme ist „Speicher freigeben“: Das legt auf deinen Befehl nicht gebrauchte RAWs in den Papierkorb.
+Originale bleiben unverändert. MaiPhoto bewegt sie nur auf deinen Befehl und nur in den Papierkorb: wenn du eine Aufnahme löschst oder mit „Speicher freigeben“ nicht gebrauchte RAWs aussortierst.
 
 ## Voraussetzungen
 
@@ -92,7 +93,7 @@ shasum -a 256 -c MaiPhoto-*-mac.zip.sha256
 
 ## Updates
 
-MaiPhoto fragt beim Start und danach einmal am Tag bei GitHub, ob es eine neue Version gibt, und zeigt sie auf der Startseite an. „Was ist neu“ listet die Änderungen seit deiner Version, „Installieren“ lädt sie, prüft die Echtheit, tauscht die App aus und startet neu. Shootings, Entscheidungen und Einstellungen bleiben erhalten, die alte Version wird entfernt. Danach kann macOS noch einmal nach dem Zugriff auf Ordner fragen.
+MaiPhoto fragt beim Start und danach einmal am Tag bei GitHub, ob es eine neue Version gibt, und zeigt sie auf der Startseite an. „Was ist neu“ listet die Änderungen seit deiner Version, „Installieren“ lädt sie, prüft die Echtheit, tauscht die App aus und startet neu. Shootings, Entscheidungen und Einstellungen bleiben erhalten, die alte Version wird entfernt. Alle Änderungen stehen immer unten links in der Seitenleiste. Danach kann macOS noch einmal nach dem Zugriff auf Ordner fragen.
 
 Die Versionen 0.1.0 und 0.2.0 können das noch nicht. Lade dafür noch einmal die ZIP, beende MaiPhoto und ersetze die alte App.
 

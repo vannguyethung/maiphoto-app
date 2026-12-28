@@ -16,11 +16,15 @@ No. MaiPhoto needs a Mac with Apple silicon (M1 or newer) and macOS 14 or newer.
 
 ### Does MaiPhoto change my originals?
 
-No. MaiPhoto keeps your decisions in its own file on this Mac. For Lightroom it writes stars, colors, keywords and adjustments to small XMP files next to the RAWs. Only “Free Up Disk Space” moves originals, into the Trash and only after you confirm.
+No. MaiPhoto keeps your decisions in its own file on this Mac. For Lightroom it writes stars, colors, keywords and adjustments to small XMP files next to the RAWs. MaiPhoto moves originals only when you delete them yourself or confirm “Free Up Disk Space”, and then always to the Trash.
 
 ### How do I update MaiPhoto?
 
 When there is a new version, it shows up on the home screen. “Install” downloads it, replaces the app and restarts. Your shoots, decisions and settings stay. macOS may ask again whether MaiPhoto can access your folders.
+
+### How do I delete a photo or video?
+
+Select it and press ⌘⌫, or click the Trash button at the bottom. The RAW, JPEG and XMP file go to your Mac’s Trash together. MaiPhoto asks the first time, and then not again until you reopen the shoot. ⌘Z brings the files back. Later you can use “File” > “Put Back…”, as long as you haven’t emptied the Trash.
 
 ### Are rejected photos deleted?
 
@@ -70,7 +74,7 @@ Clearly shaken ones, yes. They are then marked “Check” and are not suggested
 
 ### A photo or video is sideways. Can I rotate it?
 
-Yes, in the “Transform” menu below the picture or with the keys A (left) and D (right), unless you changed them. In the grid this rotates everything you selected at once. The original stays as it is. Copies and exported videos are rotated. RAWs pass the rotation on to Lightroom on first import, as long as there are no edits next to them yet. JPEGs and DNGs you rotate there yourself, and clips in DaVinci Resolve as well.
+Yes, in the “Transform” menu below the picture or with the comma (left) and period (right) keys, unless you changed them. In the grid this rotates everything you selected at once. The original stays as it is. Copies and exported videos are rotated. RAWs pass the rotation on to Lightroom on first import, as long as there are no edits next to them yet. JPEGs and DNGs you rotate there yourself, and clips in DaVinci Resolve as well.
 
 ### What are chapters, and do I have to create them myself?
 
@@ -154,7 +158,7 @@ Open the clip large and drag the handles at the start and end of the timeline. O
 
 ### Can I save a frame from a video as a photo?
 
-Yes. Open the clip, pause where you like and click “Still” or press its key, S by default. The first time, MaiPhoto asks for a folder. The photo has the full resolution of the clip, carries the time it was taken and includes rotation and LUT if you see them. There is no more detail than in the video: 4K gives you about 8 megapixels.
+Yes. Open the clip, pause where you like and click “Still” or press its key, P by default. The first time, MaiPhoto asks for a folder. The photo has the full resolution of the clip, carries the time it was taken and includes rotation and LUT if you see them. There is no more detail than in the video: 4K gives you about 8 megapixels.
 
 ### My clips look gray and flat.
 
@@ -173,6 +177,10 @@ No. Click “iPhone” on the Mac, share the shots, scan the code with the iPhon
 ### Can I straighten and rotate on the iPhone, too?
 
 Yes. If a photo is crooked, “Auto” with the angle appears at the top right: one tap straightens it. To set it yourself, use the icon with the two corners above it. Move the slider until it is level, or rotate in quarter turns, then tap “Done”. It arrives on the Mac the same way. Videos can only be rotated. The icon is missing in shares from an older version, so share those shots again.
+
+### How do I see the photo larger on the iPhone?
+
+The button with the four corners on the photo hides everything else, and you swipe as usual. The address bar belongs to the browser. It disappears if you tap “Share” and “Add to Home Screen” there and open MaiPhoto from the new icon. It asks for the password once more there.
 
 ### The iPhone doesn’t load.
 

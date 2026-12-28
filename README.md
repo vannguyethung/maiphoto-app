@@ -46,6 +46,7 @@ MaiPhoto finds the presets you marked as favorites in Lightroom Classic and show
 - **Stills:** saves a frame from a clip as a JPEG in full resolution.
 - **Your taste:** learns from finished shoots if you want it to, and only uses it when its suggestions really match your picks better.
 - **Statistics:** series and what you keep of them, focus by camera and lens, tilted photos, storage and time saved.
+- **Delete a shot:** ⌘⌫ moves RAW and JPEG, or a video, to the Trash together. MaiPhoto asks first, ⌘Z brings everything back.
 - **Free up disk space:** shows for every past shoot how much space unused RAWs take, and moves them to the Trash after you have seen them.
 - **People and chapters:** groups the faces in your photos by person and lets you correct the result, splits the day into chapters and shows where your selection has gaps.
 - **Swipe on the iPhone:** choose, see what MaiPhoto thinks of each photo, straighten with one tap and rotate, all in the browser on your own Wi-Fi, without an app and protected by a password.
@@ -54,7 +55,7 @@ MaiPhoto finds the presets you marked as favorites in Lightroom Classic and show
 
 The app only makes suggestions. You decide.
 
-Your originals stay unchanged. The only exception is “Free Up Disk Space”, which moves RAW files you don’t need to the Trash when you tell it to.
+Your originals stay unchanged. MaiPhoto only moves them when you tell it to, and only to the Trash: when you delete a shot, or when “Free Up Disk Space” clears out RAW files you don’t need.
 
 ## Requirements
 
@@ -94,7 +95,7 @@ shasum -a 256 -c MaiPhoto-*-mac.zip.sha256
 
 ## Updates
 
-MaiPhoto asks GitHub at launch and then once a day whether there is a new version, and shows it on the start page. “What’s New” lists the changes since your version, “Install” downloads it, checks that it is genuine, replaces the app and restarts. Your shoots, decisions and settings are kept, and the old version is removed. macOS may ask once more for access to your folders.
+MaiPhoto asks GitHub at launch and then once a day whether there is a new version, and shows it on the start page. “What’s New” next to it lists the changes since your version, “Install” downloads it, checks that it is genuine, replaces the app and restarts. Your shoots, decisions and settings are kept, and the old version is removed. The full list of changes is always at the bottom left of the sidebar. macOS may ask once more for access to your folders.
 
 Versions 0.1.0 and 0.2.0 can’t do this yet. Download the ZIP once more, quit MaiPhoto and replace the old app.
 
