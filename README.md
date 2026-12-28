@@ -20,7 +20,7 @@ Switch between **Photos** and **Videos** at the top of the window, or see both t
 | Photos | Videos |
 | --- | --- |
 | RAW and JPEG count as one photo, even in separate folders | Play, scrub and mark the parts you want |
-| Hints for closed eyes, blur and tilted horizons | Hints for shaky, blurry, too dark or silent parts, faces, speech and laughter |
+| Hints for closed eyes, missed focus and tilted horizons | Hints for shaky, blurry, too dark or silent parts, faces, speech and laughter |
 | **Focus check:** perfect, good, soft or missed, also as a filter | **Best moments:** marked in longer clips, one key cuts them out |
 | Recommends the best shot of a series | Recognizes wide, medium, close-up, detail and drone shots |
 | Compare up to 12 photos | Target length: how many seconds you have, how many are missing |
@@ -37,7 +37,7 @@ MaiPhoto finds the presets you marked as favorites in Lightroom Classic and show
 
 ## And also
 
-- **Import:** copies from the card and verifies every copy by checksum. Nothing on the card is deleted.
+- **Import:** copies from the card, to a second drive as well if you like, and verifies every copy by checksum. Nothing on the card is deleted.
 - **Cull with the keyboard:** keep, reject, stars, colors. Every key can be changed, ⌘Z undoes a decision.
 - **Suggest a selection:** puts together a ready-made set for each chapter with the reasons, by how generous it should be or for a number you choose.
 - **Compare faces:** switch from whole photos to faces. MaiPhoto shows every face of a series side by side, so you see who blinked in which photo.
@@ -46,7 +46,7 @@ MaiPhoto finds the presets you marked as favorites in Lightroom Classic and show
 - **Your taste:** learns from finished shoots if you want it to, and only uses it when its suggestions really match your picks better.
 - **Statistics:** series and what you keep of them, focus by camera and lens, tilted photos, storage and time saved.
 - **Free up disk space:** shows for every past shoot how much space unused RAWs take, and moves them to the Trash after you have seen them.
-- **People and chapters:** finds everyone who appears in your photos, splits the day into chapters and shows where your selection has gaps.
+- **People and chapters:** groups the faces in your photos by person and lets you correct the result, splits the day into chapters and shows where your selection has gaps.
 - **Swipe on the iPhone:** choose, straighten and rotate in the browser on your own Wi-Fi, without an app and protected by a password.
 - **JPEG copies:** with presets, logo and copyright.
 - **Light and dark, English and German.**
@@ -102,9 +102,9 @@ You can also check by hand in the MaiPhoto menu, or turn the automatic check off
 ## Privacy
 
 - Photos, videos, decisions and recognized faces stay on your Mac. There are no usage statistics.
-- The only things that go to the internet are the update check and the update itself when you install it. As with any page view, GitHub sees your IP address.
+- The only things that go to the internet are the update check and the update itself when you install it, plus feedback if you send any. As with any page view, GitHub sees your IP address.
 - Faces are compared locally and stored in `~/Library/Application Support/MaiPhoto`. For client work, you are responsible for being allowed to do that.
-- Sharing to the iPhone only runs while you use it, only accepts connections from your local network and needs both the key in the QR code and the password shown on the Mac. After several wrong attempts it is locked for a while. It is not encrypted, so only use it on your own Wi-Fi.
+- You turn sharing to the iPhone on and off yourself. It only accepts connections from your local network and needs both the key in the QR code and the password shown on the Mac. After several wrong attempts it is locked for a while. It is not encrypted, so only use it on your own Wi-Fi.
 
 ## Questions and bugs
 

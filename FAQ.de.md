@@ -28,11 +28,23 @@ Nicht von selbst. „Verworfen“ ist nur eine Markierung, und ⌘Z nimmt sie zu
 
 ### Gehen meine Fotos ins Internet?
 
-Nein. Auch Gesichter vergleicht MaiPhoto nur auf diesem Mac. Ins Internet gehen nur die Frage nach einer neuen Version, die du in den Einstellungen abschalten kannst, und ihr Download, wenn du sie installierst.
+Nein. Auch Gesichter vergleicht MaiPhoto nur auf diesem Mac. Von selbst geht nur die Frage nach einer neuen Version ins Internet, und die kannst du in den Einstellungen abschalten. Alles andere startest du selbst: das Installieren einer neuen Version, eine Rückmeldung oder das Öffnen der Projektseite.
 
 ### Ich habe den Ordner verschoben. Was jetzt?
 
 Öffne das Shooting und wähle „Ablage“ > „Ordner dieses Shootings ändern …“. Liegen die Fotos auf einem Laufwerk, schließ es zuerst an.
+
+### Wie entferne ich ein Shooting aus MaiPhoto?
+
+Klick links mit der rechten Maustaste auf das Shooting und wähl „Shooting aus MaiPhoto entfernen …“. Fotos und Videos bleiben, wo sie sind, ebenso XMP-Dateien und gespeicherte Kopien. MaiPhoto vergisst nur deine Entscheidungen, Bearbeitungen, Gesichter, iPhone-Freigaben und Vorschaubilder dazu. Das lässt sich nicht zurücknehmen. Was über „Speicher freigeben“ im Papierkorb liegt, kannst du weiter zurücklegen.
+
+### Kann MaiPhoto die Karte auf zwei Laufwerke sichern?
+
+Ja. Hak beim Einlesen „Zusätzlich auf ein zweites Laufwerk sichern“ an und wähl den Ordner. MaiPhoto vergleicht jede Kopie auf beiden Laufwerken mit der Karte.
+
+### Wie lange dauert die Bewertung bei großen Shootings?
+
+Gemessen auf einem MacBook mit M2 Pro: 2.153 Aufnahmen mit RAW und JPEG waren in rund viereinhalb Minuten bewertet, bei etwa 1,3 GB Arbeitsspeicher. Das läuft im Hintergrund, aussortieren kannst du sofort. Auf anderen Macs oder langsamen Laufwerken dauert es länger.
 
 ## Fotos aussortieren
 
@@ -43,6 +55,10 @@ Sie gehören zur selben Aufnahme, deshalb entscheidest du nur einmal. Ist ein Pa
 ### Warum steht bei einem Foto kein Fokus?
 
 Bei dunklen Bildern ohne Gesicht oder mit sehr kleinen Gesichtern wäre die Angabe geraten. Dann lässt MaiPhoto sie weg.
+
+### Erkennt MaiPhoto verwackelte Fotos?
+
+Nicht zuverlässig. Ein Bild, das als Ganzes leicht verwackelt ist, kann noch als scharf gelten. Schau dir wichtige Fotos deshalb bei 100 % an, bevor du sie behältst.
 
 ### Ein Foto oder Video steht auf der Seite. Kann ich es drehen?
 
@@ -66,7 +82,7 @@ Ja, wenn du es willst. Hak in den Einstellungen unter „Geschmack“ mindestens
 
 ### Wie kommt die gesparte Zeit in der Statistik zustande?
 
-MaiPhoto zählt die gesichteten Fotos, nimmt sie mal den Sekunden, die du je Foto ohne die App ansetzt, und zieht deine echte Zeit ab. Voreingestellt sind vorsichtige 4 Sekunden. Genauer wird es, wenn du einmal stoppst, wie lange du für 50 Fotos von Hand brauchst, und den Schnitt einträgst. Pausen über zwei Minuten zählen nicht, ebenso Fotos, die du mit einem Klick für viele auf einmal entscheidest.
+MaiPhoto zählt die gesichteten Fotos, nimmt sie mal den Sekunden, die du je Foto ohne die App ansetzt, und zieht deine echte Zeit ab. Voreingestellt sind 4 Sekunden. Genauer wird es, wenn du einmal stoppst, wie lange du für 50 Fotos von Hand brauchst, und den Schnitt einträgst. Pausen über zwei Minuten zählen nicht, ebenso mehr als 12 Fotos, die du mit einem Klick entscheidest.
 
 ### Die Bilder zweier Kameras stehen in falscher Reihenfolge.
 
@@ -79,6 +95,10 @@ In der Ansicht „Personen“ die Suche starten, eine Person anklicken und „Fo
 ### Warum gibt es bei manchen Fotos keine Regler?
 
 Die Regler wirken nur auf RAWs. Bei reinen JPEGs und bei DNG gibt es sie nicht.
+
+### Sind meine Regler auch in den JPEG-Kopien?
+
+Ja, wenn das RAW noch da ist. MaiPhoto erzeugt diese Kopien dann aus dem RAW, deshalb kann der Look der Kamera fehlen. Beim Ausgeben kannst du das abschalten. Ein Lightroom-Preset kommt nicht mit, das rechnet erst Lightroom.
 
 ## Presets aus Lightroom
 
@@ -108,7 +128,7 @@ Fast. MaiPhoto lernt die Farben aus Beispielen, Lightroom rechnet das endgültig
 
 ### Mein Preset kommt in Lightroom nicht an.
 
-Bei JPEGs geht es nur mit „Automatisch mit Plugin“, das wählst du beim Exportieren unter „Weg“. RAWs bringen ihr Preset auf beiden Wegen mit. Fotos, die schon bearbeitet sind, behalten ihre Bearbeitung, damit nichts von dir verloren geht. Steht ein Foto schon im Katalog, importiert Lightroom es nicht noch einmal, dann wähl das Preset dort direkt.
+Bei JPEGs muss der Weg „Automatisch“ gewählt sein. So ist es ab Werk, und du findest ihn beim Ausgeben unter „Weitere Optionen“. RAWs bringen ihr Preset auf beiden Wegen mit. Fotos, die schon bearbeitet sind, behalten ihre Bearbeitung, damit nichts von dir verloren geht. Steht ein Foto schon im Katalog, importiert Lightroom es nicht noch einmal, dann wähl das Preset dort direkt.
 
 ## Videos
 
@@ -144,7 +164,7 @@ Ja. Tipp beim Foto oben rechts auf das Symbol mit den zwei Winkeln. Schieb den R
 
 ### Das iPhone lädt nicht.
 
-Beide müssen im selben WLAN sein, und das Shooting muss am Mac offen bleiben. Hilft das nicht, erlaube in den Systemeinstellungen unter „Netzwerk“ > „Firewall“ eingehende Verbindungen für MaiPhoto.
+Klick am Mac auf „iPhone“ und schau, ob die Freigabe eingeschaltet ist. Beide Geräte müssen im selben WLAN sein, und das Shooting muss am Mac offen bleiben. Hilft das nicht, erlaube in den Systemeinstellungen unter „Netzwerk“ > „Firewall“ eingehende Verbindungen für MaiPhoto.
 
 ## Lightroom und Speicherplatz
 
@@ -152,13 +172,17 @@ Beide müssen im selben WLAN sein, und das Shooting muss am Mac offen bleiben. H
 
 Mit Lightroom Classic. Die Cloud-Fassung, die nur „Lightroom“ heißt, unterstützt MaiPhoto nicht.
 
+### Wie kommen meine Fotos in Lightroom?
+
+Klick auf „Ausgeben“, wähl „Lightroom“ und dann „An Lightroom senden“. Hast du Fotos behalten, nimmt MaiPhoto genau diese, dazu den Katalog, den du zuletzt benutzt hast. Beim ersten Mal richtet es in Lightroom eine kleine Erweiterung ein, dafür startet Lightroom einmal neu. Danach findest du die Fotos in Lightroom links unter „Sammlungen“.
+
 ### Meine Regler kommen in Lightroom nicht an.
 
 Stell sie vor der ersten Übergabe ein und übergib das RAW mit, nicht nur das JPEG. Hat ein Foto schon eine Bearbeitung in seiner XMP-Datei, ändert MaiPhoto sie nicht. Bei Fotos, die schon im Katalog stehen, kommen die Regler nicht an. Lies dort keine Metadaten aus der Datei, das ersetzt deine Bearbeitung in Lightroom.
 
 ### In Lightroom erscheint kein Importfenster.
 
-Schließ dort andere offene Fenster und übergib noch einmal. Im Importfenster „Hinzufügen“ und dann „Importieren“ wählen.
+Ab Werk fügt Lightroom die Fotos ohne dieses Fenster hinzu. Hast du unter „Weitere Optionen“ das Importfenster gewählt, schließ in Lightroom andere offene Fenster und übergib noch einmal. Im Importfenster „Hinzufügen“ und dann „Importieren“ wählen.
 
 ### Wie schaffe ich Platz auf der Festplatte?
 

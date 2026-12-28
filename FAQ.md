@@ -28,11 +28,23 @@ Not on their own. “Rejected” is only a mark, and ⌘Z takes it back. Only �
 
 ### Do my photos go to the internet?
 
-No. Faces are compared only on this Mac, too. The only things that go online are the check for a new version, which you can turn off in the settings, and its download when you install it.
+No. Faces are compared only on this Mac, too. The only thing that goes online by itself is the check for a new version, and you can turn that off in the settings. Everything else is started by you: installing a new version, sending feedback or opening the project page.
 
 ### I moved the folder. What now?
 
 Open the shoot and choose “File” > “Change Folders of This Shoot…”. If the photos are on a drive, connect it first.
+
+### How do I remove a shoot from MaiPhoto?
+
+Right-click the shoot in the sidebar and choose “Remove Shoot from MaiPhoto…”. Photos and videos stay where they are, and so do XMP files and saved copies. MaiPhoto only forgets your decisions, edits, faces, iPhone shares and previews for it. This can’t be undone. Anything “Free Up Disk Space” has moved to the Trash can still be put back.
+
+### Can MaiPhoto back up the card to two drives?
+
+Yes. When importing, tick “Also back up to a second drive” and choose the folder. MaiPhoto compares every copy on both drives with the card.
+
+### How long does scoring take for large shoots?
+
+Measured on a MacBook with M2 Pro: 2,153 shots with RAW and JPEG were scored in about four and a half minutes, using around 1.3 GB of memory. This runs in the background, you can start culling right away. Other Macs or slow drives take longer.
 
 ## Culling photos
 
@@ -43,6 +55,10 @@ They belong to the same shot, so you only decide once. If a pair is wrong, separ
 ### Why does a photo show no focus rating?
 
 For dark pictures without a face, or with very small faces, it would only be a guess. MaiPhoto leaves it out then.
+
+### Does MaiPhoto detect blurry photos from camera shake?
+
+Not reliably. A photo that is slightly shaky as a whole can still count as sharp. Check important photos at 100% before you keep them.
 
 ### A photo or video is sideways. Can I rotate it?
 
@@ -66,7 +82,7 @@ Yes, if you want it to. In the settings under “Your Taste”, tick at least th
 
 ### Where does the time saved in the statistics come from?
 
-MaiPhoto counts the photos you reviewed, multiplies them by the seconds you assume per photo without the app, and subtracts the time you actually spent. The default is a cautious 4 seconds. For a better figure, time yourself on 50 photos sorted by hand and enter the average. Breaks over two minutes do not count, nor do photos you decide on in one click for many.
+MaiPhoto counts the photos you reviewed, multiplies them by the seconds you assume per photo without the app, and subtracts the time you actually spent. The default is 4 seconds. For a better figure, time yourself on 50 photos sorted by hand and enter the average. Breaks over two minutes do not count, nor do more than 12 photos decided in one click.
 
 ### Pictures from two cameras are in the wrong order.
 
@@ -79,6 +95,10 @@ Start the search in the “People” view, click a person and choose “Show Pho
 ### Why can’t I adjust some photos?
 
 Adjustments only work on RAWs. They are not available for JPEG-only photos and for DNG.
+
+### Are my adjustments in the JPEG copies too?
+
+Yes, as long as the RAW is still there. MaiPhoto then makes these copies from the RAW, so the camera's own look may be missing. You can turn this off when exporting. A Lightroom preset is not included, only Lightroom can render it.
 
 ## Presets from Lightroom
 
@@ -108,7 +128,7 @@ Almost. MaiPhoto learns the colors from samples, Lightroom renders the final pic
 
 ### My preset doesn’t arrive in Lightroom.
 
-For JPEGs it only works with “Automatic with plugin”, which you choose under “Method” when you export. RAWs bring their preset along either way. Photos that are already edited keep their edits, so nothing of yours gets lost. If a photo is already in the catalog, Lightroom doesn’t import it again, so choose the preset there directly.
+For JPEGs the method “Automatic” has to be selected. It is by default, and you find it under “More Options” when you export. RAWs bring their preset along either way. Photos that are already edited keep their edits, so nothing of yours gets lost. If a photo is already in the catalog, Lightroom doesn’t import it again, so choose the preset there directly.
 
 ## Videos
 
@@ -144,7 +164,7 @@ Yes. Tap the icon with the two corners at the top right of the photo. Move the s
 
 ### The iPhone doesn’t load.
 
-Both must be on the same Wi-Fi, and the shoot must stay open on the Mac. If that doesn’t help, allow incoming connections for MaiPhoto in System Settings under “Network” > “Firewall”.
+On your Mac, click “iPhone” and check that sharing is turned on. Both must be on the same Wi-Fi, and the shoot must stay open on the Mac. If that doesn’t help, allow incoming connections for MaiPhoto in System Settings under “Network” > “Firewall”.
 
 ## Lightroom and disk space
 
@@ -152,13 +172,17 @@ Both must be on the same Wi-Fi, and the shoot must stay open on the Mac. If that
 
 Lightroom Classic. The cloud version simply called “Lightroom” is not supported.
 
+### How do my photos get into Lightroom?
+
+Click “Export”, choose “Lightroom” and then “Send to Lightroom”. If you kept photos, MaiPhoto takes exactly those, and the catalog you used last. The first time, it sets up a small add-on in Lightroom, which restarts once for that. Afterwards you find the photos in Lightroom on the left under “Collections”.
+
 ### My adjustments don’t show up in Lightroom.
 
 Make them before the first handover, and hand over the RAW as well, not just the JPEG. If a photo already has edits in its XMP file, MaiPhoto doesn’t change them. For photos that are already in the catalog, adjustments don’t come through. Don’t read metadata from the file there, it replaces your edits in Lightroom.
 
 ### No import window appears in Lightroom.
 
-Close any other open window there and hand over again. In the import window choose “Add” and then “Import”.
+By default Lightroom adds the photos without this window. If you chose the import window under “More Options”, close any other open window in Lightroom and hand over again. In the import window choose “Add” and then “Import”.
 
 ### How do I free up disk space?
 

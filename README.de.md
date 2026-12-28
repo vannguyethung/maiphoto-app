@@ -20,7 +20,7 @@ Oben im Fenster wechselst du zwischen **Fotos** und **Videos** oder siehst beide
 | Fotos | Videos |
 | --- | --- |
 | RAW und JPEG zählen als ein Foto, auch in getrennten Ordnern | Abspielen, spulen und gewünschte Stellen markieren |
-| Hinweise auf geschlossene Augen, Unschärfe und schiefen Horizont | Hinweise auf verwackelte, unscharfe, zu dunkle oder stumme Stellen, Gesichter, Gesprochenes und Lachen |
+| Hinweise auf geschlossene Augen, falsch sitzende Schärfe und schiefen Horizont | Hinweise auf verwackelte, unscharfe, zu dunkle oder stumme Stellen, Gesichter, Gesprochenes und Lachen |
 | **Fokus-Check:** perfekt, gut, weich oder daneben, auch als Filter | **Beste Stellen:** in längeren Clips markiert, ein Tastendruck schneidet sie aus |
 | Empfiehlt das beste Bild einer Serie | Erkennt Totale, Halbnah, Nah, Detail und Drohne |
 | Bis zu 12 Fotos im Vergleich | Wunschlänge: wie viele Sekunden du hast und wie viele fehlen |
@@ -37,7 +37,7 @@ MaiPhoto findet die Presets, die du in Lightroom Classic als Favorit markiert ha
 
 ## Und außerdem
 
-- **Einlesen:** kopiert von der Speicherkarte und vergleicht jede Kopie per Prüfsumme. Auf der Karte wird nichts gelöscht.
+- **Einlesen:** kopiert von der Speicherkarte, auf Wunsch zusätzlich auf ein zweites Laufwerk, und vergleicht jede Kopie per Prüfsumme. Auf der Karte wird nichts gelöscht.
 - **Sichten mit der Tastatur:** behalten, verwerfen, Sterne, Farben. Alle Tasten lassen sich ändern, ⌘Z nimmt eine Entscheidung zurück.
 - **Auswahl vorschlagen:** stellt für jedes Kapitel ein fertiges Set mit Begründungen zusammen, nach Umfang oder für eine gewünschte Anzahl.
 - **Gesichter vergleichen:** Schalte von ganzen Fotos auf Gesichter um. MaiPhoto zeigt alle Gesichter einer Serie nebeneinander. Du siehst, wer auf welchem Bild die Augen zu hat.
@@ -46,7 +46,7 @@ MaiPhoto findet die Presets, die du in Lightroom Classic als Favorit markiert ha
 - **Geschmack:** lernt auf Wunsch aus fertig sortierten Shootings und nutzt es nur, wenn die Vorschläge damit wirklich besser treffen.
 - **Statistik:** Serien und was davon bleibt, Fokus je Kamera und Objektiv, schiefe Fotos, Speicherplatz und gesparte Zeit.
 - **Speicher freigeben:** zeigt für jedes alte Shooting, wie viel Platz nicht gebrauchte RAWs belegen, und legt sie nach deiner Durchsicht in den Papierkorb.
-- **Personen und Kapitel:** findet alle, die auf deinen Fotos sind, teilt den Tag in Kapitel und zeigt, wo in der Auswahl etwas fehlt.
+- **Personen und Kapitel:** gruppiert die Gesichter auf deinen Fotos nach Personen, du kannst das Ergebnis korrigieren, teilt den Tag in Kapitel und zeigt, wo in der Auswahl etwas fehlt.
 - **Auf dem iPhone wischen:** Auswahl, Begradigen und Drehen im eigenen WLAN über den Browser, ohne App und mit Passwort geschützt.
 - **JPEG-Kopien:** mit Vorlagen, Logo und Copyright.
 - **Hell und dunkel, Englisch und Deutsch.**
@@ -100,9 +100,9 @@ Von Hand: „MaiPhoto“ > „Nach Updates suchen …“. Abschalten: in den Ein
 ## Datenschutz
 
 - Fotos, Videos, Entscheidungen und erkannte Gesichter bleiben auf dem Mac. Es gibt keine Nutzungsstatistik.
-- Ins Internet gehen nur die Suche nach Updates und das Laden, wenn du eins installierst. GitHub sieht dabei wie bei jedem Seitenaufruf die IP-Adresse.
+- Ins Internet gehen nur die Suche nach Updates und das Laden, wenn du eins installierst, dazu Rückmeldungen, wenn du welche schickst. GitHub sieht dabei wie bei jedem Seitenaufruf die IP-Adresse.
 - Gesichter werden örtlich verglichen und in `~/Library/Application Support/MaiPhoto` gespeichert. Bei Aufträgen für Kunden bist du dafür verantwortlich, dass du das darfst.
-- Die Freigabe fürs iPhone läuft nur, solange du sie nutzt, nimmt nur Verbindungen aus dem lokalen Netz an und braucht den Schlüssel aus dem QR-Code und das Passwort, das MaiPhoto am Mac zeigt. Nach mehreren falschen Eingaben ist sie eine Weile gesperrt. Sie ist nicht verschlüsselt, nutze sie deshalb nur im eigenen WLAN.
+- Die Freigabe fürs iPhone schaltest du selbst ein und aus. Sie nimmt nur Verbindungen aus dem lokalen Netz an und braucht den Schlüssel aus dem QR-Code und das Passwort, das MaiPhoto am Mac zeigt. Nach mehreren falschen Eingaben ist sie eine Weile gesperrt. Sie ist nicht verschlüsselt, nutze sie deshalb nur im eigenen WLAN.
 
 ## Fragen und Fehler
 
