@@ -58,7 +58,7 @@ Bei dunklen Bildern ohne Gesicht oder mit sehr kleinen Gesichtern wäre die Anga
 
 ### Erkennt MaiPhoto verwackelte Fotos?
 
-Nicht zuverlässig. Ein Bild, das als Ganzes leicht verwackelt ist, kann noch als scharf gelten. Schau dir wichtige Fotos deshalb bei 100 % an, bevor du sie behältst.
+Deutlich verwackelte ja. Sie stehen dann auf „Prüfen“ und werden nicht vorgeschlagen. Ganz leichtes Verwackeln kann noch als scharf gelten. Schau dir wichtige Fotos deshalb bei 100 % an.
 
 ### Ein Foto oder Video steht auf der Seite. Kann ich es drehen?
 
@@ -95,6 +95,10 @@ In der Ansicht „Personen“ die Suche starten, eine Person anklicken und „Fo
 ### Warum gibt es bei manchen Fotos keine Regler?
 
 Die Regler wirken nur auf RAWs. Bei reinen JPEGs und bei DNG gibt es sie nicht.
+
+### Wie kommen meine Fotos nach Apple Fotos?
+
+Klick auf „Ausgeben“, wähl „JPEG-Kopien“ und speichere sie. Klick danach auf „Im Finder zeigen“ und zieh die Fotos oder den Ordner auf das Symbol von „Fotos“ im Dock.
 
 ### Sind meine Regler auch in den JPEG-Kopien?
 

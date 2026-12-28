@@ -58,7 +58,7 @@ For dark pictures without a face, or with very small faces, it would only be a g
 
 ### Does MaiPhoto detect blurry photos from camera shake?
 
-Not reliably. A photo that is slightly shaky as a whole can still count as sharp. Check important photos at 100% before you keep them.
+Clearly shaken ones, yes. They are then marked “Check” and are not suggested. Very slight shake can still count as sharp. So look at important photos at 100%.
 
 ### A photo or video is sideways. Can I rotate it?
 
@@ -95,6 +95,10 @@ Start the search in the “People” view, click a person and choose “Show Pho
 ### Why can’t I adjust some photos?
 
 Adjustments only work on RAWs. They are not available for JPEG-only photos and for DNG.
+
+### How do I get my photos into Apple Photos?
+
+Click “Export”, choose “JPEG Copies” and save them. Then click “Show in Finder” and drag the photos or the folder onto the Photos icon in the Dock.
 
 ### Are my adjustments in the JPEG copies too?
 

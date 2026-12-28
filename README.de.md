@@ -20,7 +20,7 @@ Oben im Fenster wechselst du zwischen **Fotos** und **Videos** oder siehst beide
 | Fotos | Videos |
 | --- | --- |
 | RAW und JPEG zählen als ein Foto, auch in getrennten Ordnern | Abspielen, spulen und gewünschte Stellen markieren |
-| Hinweise auf geschlossene Augen, falsch sitzende Schärfe und schiefen Horizont | Hinweise auf verwackelte, unscharfe, zu dunkle oder stumme Stellen, Gesichter, Gesprochenes und Lachen |
+| Hinweise auf geschlossene Augen, falsch sitzende Schärfe, Verwackeln und schiefen Horizont | Hinweise auf verwackelte, unscharfe, zu dunkle oder stumme Stellen, Gesichter, Gesprochenes und Lachen |
 | **Fokus-Check:** perfekt, gut, weich oder daneben, auch als Filter | **Beste Stellen:** in längeren Clips markiert, ein Tastendruck schneidet sie aus |
 | Empfiehlt das beste Bild einer Serie | Erkennt Totale, Halbnah, Nah, Detail und Drohne |
 | Bis zu 12 Fotos im Vergleich | Wunschlänge: wie viele Sekunden du hast und wie viele fehlen |

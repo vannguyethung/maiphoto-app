@@ -20,7 +20,7 @@ Switch between **Photos** and **Videos** at the top of the window, or see both t
 | Photos | Videos |
 | --- | --- |
 | RAW and JPEG count as one photo, even in separate folders | Play, scrub and mark the parts you want |
-| Hints for closed eyes, missed focus and tilted horizons | Hints for shaky, blurry, too dark or silent parts, faces, speech and laughter |
+| Hints for closed eyes, missed focus, camera shake and tilted horizons | Hints for shaky, blurry, too dark or silent parts, faces, speech and laughter |
 | **Focus check:** perfect, good, soft or missed, also as a filter | **Best moments:** marked in longer clips, one key cuts them out |
 | Recommends the best shot of a series | Recognizes wide, medium, close-up, detail and drone shots |
 | Compare up to 12 photos | Target length: how many seconds you have, how many are missing |
