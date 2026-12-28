@@ -1,0 +1,11 @@
+name: Idea or wish / Idee oder Wunsch
+description: Something you would like MaiPhoto to do. / Etwas, das MaiPhoto können sollte.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help you? / Was würde dir helfen?
+      description: Tell me what you are trying to do. This page is public. / Beschreib, was du vorhast. Diese Seite ist öffentlich.
+    validations:
+      required: true
