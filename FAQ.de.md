@@ -34,6 +34,10 @@ Nein. Auch Gesichter vergleicht MaiPhoto nur auf diesem Mac. Von selbst geht nur
 
 Öffne das Shooting und wähle „Ablage“ > „Ordner dieses Shootings ändern …“. Liegen die Fotos auf einem Laufwerk, schließ es zuerst an.
 
+### Wie ordne ich meine Shootings?
+
+Zieh sie links in die Reihenfolge, die du willst. Eine Überschrift wie „Hochzeit“ legst du über „Ablage“ > „Neue Überschrift …“ an und ziehst die Shootings darunter. Löschst du eine Überschrift, bleiben ihre Shootings erhalten.
+
 ### Wie entferne ich ein Shooting aus MaiPhoto?
 
 Klick links mit der rechten Maustaste auf das Shooting und wähl „Shooting aus MaiPhoto entfernen …“. Fotos und Videos bleiben, wo sie sind, ebenso XMP-Dateien und gespeicherte Kopien. MaiPhoto vergisst nur deine Entscheidungen, Bearbeitungen, Gesichter, iPhone-Freigaben und Vorschaubilder dazu. Das lässt sich nicht zurücknehmen. Was über „Speicher freigeben“ im Papierkorb liegt, kannst du weiter zurücklegen.
@@ -51,6 +55,10 @@ Gemessen auf einem MacBook mit M2 Pro: 2.153 Aufnahmen mit RAW und JPEG waren in
 ### Warum sehe ich RAW und JPEG nur als ein Foto?
 
 Sie gehören zur selben Aufnahme, deshalb entscheidest du nur einmal. Ist ein Paar falsch verbunden, trennst du es unter „Darstellung > Zuordnung“.
+
+### Warum fehlt eine doppelte Datei wie „IMG_1 2.CR3“?
+
+Sie ist eine genaue Kopie des Originals, deshalb blendet MaiPhoto sie aus. Gelöscht wird sie nicht. Sichtbar bleibt sie, wenn du schon über sie entschieden hast oder ihre XMP-Datei von der des Originals abweicht. „Speicher freigeben“ lässt ausgeblendete Kopien liegen.
 
 ### Warum steht bei einem Foto kein Fokus?
 

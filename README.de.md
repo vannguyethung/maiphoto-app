@@ -41,6 +41,7 @@ MaiPhoto findet die Presets, die du in Lightroom Classic als Favorit markiert ha
 - **Sichten mit der Tastatur:** behalten, verwerfen, Sterne, Farben. Alle Tasten lassen sich ändern, ⌘Z nimmt eine Entscheidung zurück.
 - **Auswahl vorschlagen:** stellt für jedes Kapitel ein fertiges Set mit Begründungen zusammen, nach Umfang oder für eine gewünschte Anzahl.
 - **Gesichter vergleichen:** Schalte von ganzen Fotos auf Gesichter um. MaiPhoto zeigt alle Gesichter einer Serie nebeneinander. Du siehst, wer auf welchem Bild die Augen zu hat.
+- **Eigene Ordnung:** Shootings unter Überschriften wie „Hochzeit“ sammeln und in die gewünschte Reihenfolge ziehen.
 - **Fotos und Videos drehen:** auch viele auf einmal, das Original bleibt, wie es ist.
 - **Standbild:** sichert ein Bild aus einem Clip als JPEG in voller Auflösung.
 - **Geschmack:** lernt auf Wunsch aus fertig sortierten Shootings und nutzt es nur, wenn die Vorschläge damit wirklich besser treffen.

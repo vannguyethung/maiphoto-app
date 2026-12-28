@@ -34,6 +34,10 @@ No. Faces are compared only on this Mac, too. The only thing that goes online by
 
 Open the shoot and choose “File” > “Change Folders of This Shoot…”. If the photos are on a drive, connect it first.
 
+### How do I organize my shoots?
+
+Drag them into the order you want on the left. Create a heading such as “Weddings” with “File” > “New Heading…” and drag the shoots under it. If you delete a heading, its shoots stay.
+
 ### How do I remove a shoot from MaiPhoto?
 
 Right-click the shoot in the sidebar and choose “Remove Shoot from MaiPhoto…”. Photos and videos stay where they are, and so do XMP files and saved copies. MaiPhoto only forgets your decisions, edits, faces, iPhone shares and previews for it. This can’t be undone. Anything “Free Up Disk Space” has moved to the Trash can still be put back.
@@ -51,6 +55,10 @@ Measured on a MacBook with M2 Pro: 2,153 shots with RAW and JPEG were scored in 
 ### Why do RAW and JPEG show up as one photo?
 
 They belong to the same shot, so you only decide once. If a pair is wrong, separate it under “View > Matching”.
+
+### Why is a duplicate file such as “IMG_1 2.CR3” missing?
+
+It is an exact copy of the original, so MaiPhoto hides it. It is not deleted. It stays visible if you have already decided on it or if its XMP file differs from the one of the original. “Free Up Disk Space” leaves hidden copies where they are.
 
 ### Why does a photo show no focus rating?
 

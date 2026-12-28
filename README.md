@@ -41,6 +41,7 @@ MaiPhoto finds the presets you marked as favorites in Lightroom Classic and show
 - **Cull with the keyboard:** keep, reject, stars, colors. Every key can be changed, ⌘Z undoes a decision.
 - **Suggest a selection:** puts together a ready-made set for each chapter with the reasons, by how generous it should be or for a number you choose.
 - **Compare faces:** switch from whole photos to faces. MaiPhoto shows every face of a series side by side, so you see who blinked in which photo.
+- **Your own order:** put your shoots under headings such as “Weddings” and drag them into place.
 - **Rotate photos and videos:** many at once if you like, the original stays as it is.
 - **Stills:** saves a frame from a clip as a JPEG in full resolution.
 - **Your taste:** learns from finished shoots if you want it to, and only uses it when its suggestions really match your picks better.
