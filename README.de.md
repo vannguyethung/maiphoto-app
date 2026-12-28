@@ -102,7 +102,7 @@ Von Hand: „MaiPhoto“ > „Nach Updates suchen …“. Abschalten: in den Ein
 ## Datenschutz
 
 - Fotos, Videos, Entscheidungen und erkannte Gesichter bleiben auf dem Mac. Es gibt keine Nutzungsstatistik.
-- Ins Internet gehen nur die Suche nach Updates und das Laden, wenn du eins installierst, dazu Rückmeldungen, wenn du welche schickst. GitHub sieht dabei wie bei jedem Seitenaufruf die IP-Adresse.
+- Ins Internet gehen nur die Suche nach Updates und das Laden, wenn du eins installierst, dazu Rückmeldungen, wenn du welche schickst. Öffnet dein Mac E-Mails im Browser, gehen Text und Fehlerprotokoll schon beim Öffnen der vorbereiteten Nachricht an Gmail. GitHub sieht dabei wie bei jedem Seitenaufruf die IP-Adresse.
 - Gesichter werden örtlich verglichen und in `~/Library/Application Support/MaiPhoto` gespeichert. Bei Aufträgen für Kunden bist du dafür verantwortlich, dass du das darfst.
 - Die Freigabe fürs iPhone schaltest du selbst ein und aus. Sie nimmt nur Verbindungen aus dem lokalen Netz an und braucht den Schlüssel aus dem QR-Code und das Passwort, das MaiPhoto am Mac zeigt. Nach mehreren falschen Eingaben ist sie eine Weile gesperrt. Sie ist nicht verschlüsselt, nutze sie deshalb nur im eigenen WLAN.
 

@@ -104,7 +104,7 @@ You can also check by hand in the MaiPhoto menu, or turn the automatic check off
 ## Privacy
 
 - Photos, videos, decisions and recognized faces stay on your Mac. There are no usage statistics.
-- The only things that go to the internet are the update check and the update itself when you install it, plus feedback if you send any. As with any page view, GitHub sees your IP address.
+- The only things that go to the internet are the update check and the update itself when you install it, plus feedback if you send any. If your Mac opens email in the browser, your text and the error log already go to Gmail when you open the prepared message. As with any page view, GitHub sees your IP address.
 - Faces are compared locally and stored in `~/Library/Application Support/MaiPhoto`. For client work, you are responsible for being allowed to do that.
 - You turn sharing to the iPhone on and off yourself. It only accepts connections from your local network and needs both the key in the QR code and the password shown on the Mac. After several wrong attempts it is locked for a while. It is not encrypted, so only use it on your own Wi-Fi.
 
