@@ -93,7 +93,7 @@ Mark your presets as favorites in Lightroom Classic, then open a photo and choos
 
 ## Adjust, then hand over to Lightroom
 
-Move the sliders first, then export to Lightroom Classic. In its import window choose “Add” and “Import”.
+Move the sliders first, then click “Export”, “Lightroom” and “Send to Lightroom”. The photos arrive in Lightroom Classic on their own.
 
 <a href="https://github.com/vannguyethung/maiphoto-app/raw/main/tutorials/lightroom.mp4"><img src="tutorials/lightroom.gif" width="720" alt="Adjust, then hand over to Lightroom"></a>
 
