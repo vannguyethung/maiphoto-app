@@ -80,6 +80,10 @@ Deutlich verwackelte ja. Sie stehen dann auf „Prüfen“ und werden nicht vorg
 
 Ja, im Menü „Transformieren“ unter dem Bild oder mit den Tasten Komma (links) und Punkt (rechts), wenn du sie nicht geändert hast. Im Raster dreht das alle ausgewählten auf einmal. Das Original bleibt, wie es ist. Kopien und ausgegebene Videos sind gedreht. RAWs geben die Drehung beim ersten Import an Lightroom weiter, wenn neben ihnen noch keine Bearbeitung liegt. JPEGs und DNGs drehst du dort selbst, Clips in DaVinci Resolve ebenso.
 
+### Kann ich Fotos zuschneiden?
+
+Ja. Öffne das Foto groß und wähl „Transformieren“ > „Zuschneiden“, ab Werk Taste X. Zieh an den Ecken oder Seiten, verschieb den Rahmen oder nimm ein festes Format. Mit gedrückter Umschalttaste bleibt das Verhältnis gleich. Das Original bleibt ganz: Der Ausschnitt gilt für den JPEG-Export, geht an Lightroom mit und ist auch am iPhone zu sehen.
+
 ### Was sind Kapitel, und muss ich sie selbst anlegen?
 
 Ein Kapitel ist ein Teil des Tages, etwa Trauung oder Feier. Klick über den Fotos auf das Buch und dann auf „Vorschlagen“. MaiPhoto teilt das Shooting dort, wo lange nicht fotografiert wurde oder die Bilder sich deutlich ändern. Was darauf zu sehen ist, erkennt es nicht, deshalb gibst du den Kapiteln selbst Namen. Grenzen kannst du verschieben und eigene Kapitel anlegen. Kapitel helfen beim Filtern, beim Vorschlagen einer Auswahl und beim Lückencheck. Ohne sie geht alles andere genauso.

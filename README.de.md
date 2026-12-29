@@ -43,6 +43,7 @@ MaiPhoto findet die Presets, die du in Lightroom Classic als Favorit markiert ha
 - **Gesichter vergleichen:** Schalte von ganzen Fotos auf Gesichter um. MaiPhoto zeigt alle Gesichter einer Serie nebeneinander. Du siehst, wer auf welchem Bild die Augen zu hat.
 - **Eigene Ordnung:** Shootings unter Überschriften wie „Hochzeit“ sammeln und in die gewünschte Reihenfolge ziehen. Ab 15 Shootings findet ein Suchfeld sie nach Namen.
 - **Fotos und Videos drehen:** auch viele auf einmal, das Original bleibt, wie es ist.
+- **Fotos zuschneiden:** Rahmen ziehen oder ein Format wie 3:2, 5:4, 1:1 oder 16:9 wählen. Das Original bleibt ganz, der Ausschnitt gilt für JPEG-Exporte und kommt in Lightroom Classic an.
 - **Standbild:** sichert ein Bild aus einem Clip als JPEG in voller Auflösung.
 - **Geschmack:** lernt auf Wunsch aus fertig sortierten Shootings und nutzt es nur, wenn die Vorschläge damit wirklich besser treffen.
 - **Statistik:** Serien und was davon bleibt, Fokus je Kamera und Objektiv, schiefe Fotos, Speicherplatz und gesparte Zeit.

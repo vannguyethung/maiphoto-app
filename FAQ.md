@@ -80,6 +80,10 @@ Clearly shaken ones, yes. They are then marked “Check” and are not suggested
 
 Yes, in the “Transform” menu below the picture or with the comma (left) and period (right) keys, unless you changed them. In the grid this rotates everything you selected at once. The original stays as it is. Copies and exported videos are rotated. RAWs pass the rotation on to Lightroom on first import, as long as there are no edits next to them yet. JPEGs and DNGs you rotate there yourself, and clips in DaVinci Resolve as well.
 
+### Can I crop photos?
+
+Yes. Open the photo large and choose “Transform” > “Crop”, X by default. Drag the corners or sides, move the frame or pick a fixed ratio. Hold Shift to keep the ratio. Your original stays whole: the crop applies to JPEG export, goes along to Lightroom and also shows on the iPhone.
+
 ### What are chapters, and do I have to create them myself?
 
 A chapter is one part of the day, such as the ceremony or the party. Click the book above the photos, then “Suggest”. MaiPhoto splits the shoot where no photos were taken for a while or the pictures change clearly. It cannot tell what they show, so you name the chapters yourself. You can move their boundaries and create your own. Chapters help with filtering, with suggesting a selection and with the gap check. Everything else works just the same without them.

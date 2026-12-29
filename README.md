@@ -43,6 +43,7 @@ MaiPhoto finds the presets you marked as favorites in Lightroom Classic and show
 - **Compare faces:** switch from whole photos to faces. MaiPhoto shows every face of a series side by side, so you see who blinked in which photo.
 - **Your own order:** put your shoots under headings such as “Weddings” and drag them into place. From 15 shoots on, a search field finds them by name.
 - **Rotate photos and videos:** many at once if you like, the original stays as it is.
+- **Crop photos:** drag the frame or pick a ratio like 3:2, 5:4, 1:1 or 16:9. The original stays whole, and the crop goes into JPEG exports and to Lightroom Classic.
 - **Stills:** saves a frame from a clip as a JPEG in full resolution.
 - **Your taste:** learns from finished shoots if you want it to, and only uses it when its suggestions really match your picks better.
 - **Statistics:** series and what you keep of them, focus by camera and lens, tilted photos, storage and time saved.
