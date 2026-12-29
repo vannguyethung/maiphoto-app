@@ -1,6 +1,6 @@
 # Terms of Use
 
-Last updated: December 27, 2026
+Last updated: December 29, 2026
 
 ## 1. What this is about
 
@@ -49,4 +49,4 @@ If these terms change, MaiPhoto shows them to you again before you continue usin
 
 ## 10. Final provisions
 
-German law applies. As a consumer, you keep the protection of the mandatory rules of the country you live in. If a provision is invalid, the law applies in its place and the other provisions remain in effect. These terms are available in German and English. If they conflict, the German version applies, but for consumers the version that is more favorable to them.
+German law applies. As a consumer, you keep the protection of the mandatory rules of the country you live in. If a provision is invalid, the law applies in its place and the other provisions remain in effect. These terms are available in several languages. If they conflict, the German version applies, but for consumers the version that is more favorable to them.

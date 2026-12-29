@@ -1,6 +1,6 @@
 # Nutzungsbedingungen
 
-Stand: 27. Dezember 2026
+Stand: 29. Dezember 2026
 
 ## 1. Worum es geht
 
@@ -49,4 +49,4 @@ Fotos, Videos, Entscheidungen und erkannte Gesichter bleiben auf deinem Mac, sol
 
 ## 10. Schluss
 
-Es gilt deutsches Recht. Als Verbraucher behältst du den Schutz der zwingenden Vorschriften des Landes, in dem du lebst. Ist eine Bestimmung unwirksam, gilt an ihrer Stelle das Gesetz, die übrigen Bestimmungen bleiben wirksam. Diese Bedingungen gibt es auf Deutsch und Englisch. Bei Widersprüchen gilt die deutsche Fassung, für Verbraucher aber die Fassung, die für sie günstiger ist.
+Es gilt deutsches Recht. Als Verbraucher behältst du den Schutz der zwingenden Vorschriften des Landes, in dem du lebst. Ist eine Bestimmung unwirksam, gilt an ihrer Stelle das Gesetz, die übrigen Bestimmungen bleiben wirksam. Diese Bedingungen gibt es in mehreren Sprachen. Bei Widersprüchen gilt die deutsche Fassung, für Verbraucher aber die Fassung, die für sie günstiger ist.

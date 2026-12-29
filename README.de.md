@@ -51,7 +51,7 @@ MaiPhoto findet die Presets, die du in Lightroom Classic als Favorit markiert ha
 - **Personen und Kapitel:** gruppiert die Gesichter auf deinen Fotos nach Personen, du kannst das Ergebnis korrigieren, teilt den Tag in Kapitel und zeigt, wo in der Auswahl etwas fehlt.
 - **Auf dem iPhone wischen:** Auswahl, Einschätzung zu jedem Foto, Begradigen mit einem Tipp und Drehen im eigenen WLAN über den Browser, ohne App und mit einem Passwort geschützt, das abläuft.
 - **JPEG-Kopien:** mit Vorlagen, Logo und Copyright, auf Wunsch in mehreren Größen auf einmal.
-- **Hell und dunkel, Englisch und Deutsch.**
+- **Hell und dunkel, in sechs Sprachen:** Englisch, Deutsch, Spanisch, Französisch, Italienisch und Vietnamesisch. Du wählst sie oben rechts, solange kein Shooting offen ist. Die Videos sind auf Englisch.
 
 Die App macht nur Vorschläge. Entscheiden tust du.
 

@@ -51,7 +51,7 @@ MaiPhoto finds the presets you marked as favorites in Lightroom Classic and show
 - **People and chapters:** groups the faces in your photos by person and lets you correct the result, splits the day into chapters and shows where your selection has gaps.
 - **Swipe on the iPhone:** choose, see what MaiPhoto thinks of each photo, straighten with one tap and rotate, all in the browser on your own Wi-Fi, without an app and protected by a password that expires.
 - **JPEG copies:** with saved settings, logo and copyright, in several sizes at once if you like.
-- **Light and dark, English and German.**
+- **Light and dark, in six languages:** English, German, Spanish, French, Italian and Vietnamese. Pick yours at the top right when no shoot is open. The videos are in English.
 
 The app only makes suggestions. You decide.
 
@@ -118,7 +118,7 @@ MaiPhoto is free, and everything works without paying. If it saves you an evenin
 
 ## Terms of use and licenses
 
-MaiPhoto is free. The [terms of use](TERMS.md) apply, please read them before you download it. Most important: keep your own complete backup of your photos and videos.
+MaiPhoto is free. The [terms of use](TERMS.md) apply (also in [German](TERMS.de.md), [Spanish](TERMS.es.md), [French](TERMS.fr.md), [Italian](TERMS.it.md) and [Vietnamese](TERMS.vi.md)), please read them before you download it. Most important: keep your own complete backup of your photos and videos.
 
 The components used are listed in [LICENSES.md](LICENSES.md). MaiPhoto itself is not open source, all rights reserved.
 
