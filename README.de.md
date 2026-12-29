@@ -49,7 +49,7 @@ MaiPhoto findet die Presets, die du in Lightroom Classic als Favorit markiert ha
 - **Aufnahmen löschen:** ⌘⌫ legt RAW und JPEG oder ein Video zusammen in den Papierkorb. MaiPhoto fragt vorher, ⌘Z holt alles zurück.
 - **Speicher freigeben:** zeigt für jedes alte Shooting, wie viel Platz nicht gebrauchte RAWs belegen, und legt sie nach deiner Durchsicht in den Papierkorb. Auch die kleinen Bilder für Personensuche und Vorschau lassen sich dort leeren.
 - **Personen und Kapitel:** gruppiert die Gesichter auf deinen Fotos nach Personen, du kannst das Ergebnis korrigieren, teilt den Tag in Kapitel und zeigt, wo in der Auswahl etwas fehlt.
-- **Auf dem iPhone wischen:** Auswahl, Einschätzung zu jedem Foto, Begradigen mit einem Tipp und Drehen im eigenen WLAN über den Browser, ohne App und mit Passwort geschützt.
+- **Auf dem iPhone wischen:** Auswahl, Einschätzung zu jedem Foto, Begradigen mit einem Tipp und Drehen im eigenen WLAN über den Browser, ohne App und mit einem Passwort geschützt, das abläuft.
 - **JPEG-Kopien:** mit Vorlagen, Logo und Copyright, auf Wunsch in mehreren Größen auf einmal.
 - **Hell und dunkel, Englisch und Deutsch.**
 
@@ -106,7 +106,7 @@ Von Hand: „MaiPhoto“ > „Nach Updates suchen …“. Abschalten: in den Ein
 - Fotos, Videos, Entscheidungen und erkannte Gesichter bleiben auf dem Mac. Es gibt keine Nutzungsstatistik.
 - Ins Internet gehen nur die Suche nach Updates und das Laden, wenn du eins installierst, dazu Rückmeldungen, wenn du welche schickst. Öffnet dein Mac E-Mails im Browser, gehen Text und Fehlerprotokoll schon beim Öffnen der vorbereiteten Nachricht an Gmail. GitHub sieht dabei wie bei jedem Seitenaufruf die IP-Adresse.
 - Gesichter werden örtlich verglichen und in `~/Library/Application Support/MaiPhoto` gespeichert. Bei Aufträgen für Kunden bist du dafür verantwortlich, dass du das darfst.
-- Die Freigabe fürs iPhone schaltest du selbst ein und aus. Sie nimmt nur Verbindungen aus dem lokalen Netz an und braucht den Schlüssel aus dem QR-Code und das Passwort, das MaiPhoto am Mac zeigt. Nach mehreren falschen Eingaben ist sie eine Weile gesperrt. Sie ist nicht verschlüsselt, nutze sie deshalb nur im eigenen WLAN.
+- Die Freigabe fürs iPhone schaltest du selbst ein und aus. Sie nimmt nur Verbindungen aus dem lokalen Netz an und braucht den Schlüssel aus dem QR-Code und das Passwort, das MaiPhoto am Mac zeigt. Das Passwort läuft nach zehn Minuten ab, „iPhone trennen“ sperrt auch schon verbundene Geräte aus. Nach mehreren falschen Eingaben ist sie eine Weile gesperrt. Sie ist nicht verschlüsselt, nutze sie deshalb nur im eigenen WLAN, nicht in einem fremden wie im Café.
 
 ## Fragen und Fehler
 

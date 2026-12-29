@@ -14,6 +14,10 @@ No. MaiPhoto needs a Mac with Apple silicon (M1 or newer) and macOS 14 or newer.
 
 ## General
 
+### What happens if MaiPhoto quits unexpectedly?
+
+Your decisions are still there, MaiPhoto saves each one right away. At most you lose what you were just dragging at that moment, such as a slider. On the iPhone, decisions stay saved until the Mac has taken them over.
+
 ### Does MaiPhoto change my originals?
 
 No. MaiPhoto keeps your decisions in its own file on this Mac. For Lightroom it writes stars, colors, keywords and adjustments to small XMP files next to the RAWs. MaiPhoto moves originals only when you delete them yourself or confirm “Free Up Disk Space”, and then always to the Trash.
@@ -181,6 +185,10 @@ Yes. If a photo is crooked, “Auto” with the angle appears at the top right: 
 ### How do I see the photo larger on the iPhone?
 
 The button with the four corners on the photo hides everything else, and you swipe as usual. The address bar belongs to the browser. It disappears if you tap “Share” and “Add to Home Screen” there and open MaiPhoto from the new icon. It asks for the password once more there.
+
+### How secure is the connection to the iPhone?
+
+Only someone on the same network who has the QR code and enters the password from your Mac gets in. The password expires after ten minutes, and several wrong attempts lock it for a while. “Disconnect iPhone” also locks out devices that are already connected. The connection is not encrypted, though: use it on your own Wi-Fi, not on someone else’s, such as in a café or hotel.
 
 ### The iPhone doesn’t load.
 

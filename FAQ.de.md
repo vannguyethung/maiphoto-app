@@ -14,6 +14,10 @@ Nein. MaiPhoto braucht einen Mac mit Apple-Chip (M1 oder neuer) und macOS 14 ode
 
 ## Allgemein
 
+### Was passiert, wenn MaiPhoto unerwartet beendet wird?
+
+Deine Entscheidungen sind noch da, MaiPhoto speichert jede sofort. Verloren geht höchstens, was du in dem Moment gerade noch gezogen hast, zum Beispiel ein Regler. Auf dem iPhone bleiben Entscheidungen gespeichert, bis der Mac sie übernommen hat.
+
 ### Verändert MaiPhoto meine Originale?
 
 Nein. Deine Entscheidungen speichert MaiPhoto in einer eigenen Datei auf diesem Mac. Für Lightroom schreibt es Sterne, Farben, Stichwörter und Regler in kleine XMP-Dateien neben den RAWs. Originale bewegt MaiPhoto nur, wenn du sie selbst löschst oder „Speicher freigeben“ bestätigst, und dann immer in den Papierkorb.
@@ -181,6 +185,10 @@ Ja. Ist ein Foto schief, steht oben rechts „Auto“ mit dem Winkel: Ein Tipp r
 ### Wie sehe ich das Foto auf dem iPhone größer?
 
 Der Knopf mit den vier Ecken im Foto blendet alles andere aus, gewischt wird wie sonst. Die Adressleiste gehört zum Browser. Sie verschwindet, wenn du dort „Teilen“ und „Zum Home-Bildschirm“ antippst und MaiPhoto über das neue Symbol öffnest. Das Passwort fragt es dort noch einmal.
+
+### Wie sicher ist die Verbindung zum iPhone?
+
+Hinein kommt nur, wer im selben Netz ist, den QR-Code hat und das Passwort vom Mac eingibt. Das Passwort läuft nach zehn Minuten ab, und nach mehreren falschen Eingaben ist eine Weile gesperrt. „iPhone trennen“ sperrt auch schon verbundene Geräte aus. Die Verbindung ist aber nicht verschlüsselt: Nutze sie im eigenen WLAN, nicht in einem fremden wie im Café oder Hotel.
 
 ### Das iPhone lädt nicht.
 

@@ -49,7 +49,7 @@ MaiPhoto finds the presets you marked as favorites in Lightroom Classic and show
 - **Delete a shot:** ⌘⌫ moves RAW and JPEG, or a video, to the Trash together. MaiPhoto asks first, ⌘Z brings everything back.
 - **Free up disk space:** shows for every past shoot how much space unused RAWs take, and moves them to the Trash after you have seen them. It can also clear the small pictures MaiPhoto keeps for people search and previews.
 - **People and chapters:** groups the faces in your photos by person and lets you correct the result, splits the day into chapters and shows where your selection has gaps.
-- **Swipe on the iPhone:** choose, see what MaiPhoto thinks of each photo, straighten with one tap and rotate, all in the browser on your own Wi-Fi, without an app and protected by a password.
+- **Swipe on the iPhone:** choose, see what MaiPhoto thinks of each photo, straighten with one tap and rotate, all in the browser on your own Wi-Fi, without an app and protected by a password that expires.
 - **JPEG copies:** with saved settings, logo and copyright, in several sizes at once if you like.
 - **Light and dark, English and German.**
 
@@ -106,7 +106,7 @@ You can also check by hand in the MaiPhoto menu, or turn the automatic check off
 - Photos, videos, decisions and recognized faces stay on your Mac. There are no usage statistics.
 - The only things that go to the internet are the update check and the update itself when you install it, plus feedback if you send any. If your Mac opens email in the browser, your text and the error log already go to Gmail when you open the prepared message. As with any page view, GitHub sees your IP address.
 - Faces are compared locally and stored in `~/Library/Application Support/MaiPhoto`. For client work, you are responsible for being allowed to do that.
-- You turn sharing to the iPhone on and off yourself. It only accepts connections from your local network and needs both the key in the QR code and the password shown on the Mac. After several wrong attempts it is locked for a while. It is not encrypted, so only use it on your own Wi-Fi.
+- You turn sharing to the iPhone on and off yourself. It only accepts connections from your local network and needs both the key in the QR code and the password shown on the Mac. The password expires after ten minutes, and “Disconnect iPhone” also locks out devices that are already connected. After several wrong attempts it is locked for a while. It is not encrypted, so only use it on your own Wi-Fi, not on someone else’s, such as in a café.
 
 ## Questions and bugs
 
