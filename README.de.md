@@ -52,7 +52,7 @@ MaiPhoto findet die Presets, die du in Lightroom Classic als Favorit markiert ha
 - **Personen und Kapitel:** gruppiert die Gesichter auf deinen Fotos nach Personen, du kannst das Ergebnis korrigieren, teilt den Tag in Kapitel und zeigt, wo in der Auswahl etwas fehlt.
 - **Auf dem iPhone wischen:** Auswahl, Einschätzung zu jedem Foto, Begradigen mit einem Tipp und Drehen im eigenen WLAN über den Browser, ohne App und mit einem Passwort geschützt, das abläuft.
 - **JPEG-Kopien:** mit Vorlagen, Logo und Copyright, auf Wunsch in mehreren Größen auf einmal.
-- **Hell und dunkel, in sechs Sprachen:** Englisch, Deutsch, Spanisch, Französisch, Italienisch und Vietnamesisch. Du wählst sie oben rechts, solange kein Shooting offen ist. Die Videos sind auf Englisch.
+- **Hell und dunkel, in sechs Sprachen:** Englisch, Deutsch, Spanisch, Französisch, Italienisch und Vietnamesisch. Beim Start nimmt MaiPhoto die Sprache deines Macs, sonst Englisch. Umstellen kannst du sie oben rechts, solange kein Shooting offen ist. Die Videos sind auf Englisch.
 
 Die App macht nur Vorschläge. Entscheiden tust du.
 
@@ -70,21 +70,15 @@ Formate: RAF, CR2, CR3, NEF, ARW, ORF, RW2, DNG, JPEG, HEIF, TIFF, MOV und MP4. 
 
 1. `MaiPhoto-…-mac.zip` unter [Releases](https://github.com/vannguyethung/maiphoto-app/releases/latest) laden und doppelklicken.
 2. `MaiPhoto.app` in den Ordner „Programme“ ziehen.
-3. Öffnen und einmal freigeben, siehe unten.
+3. Öffnen und mit „Öffnen“ bestätigen.
 4. Beim ersten Start die [Nutzungsbedingungen](TERMS.de.md) lesen und zustimmen. Ohne Zustimmung lässt sich die App nicht nutzen.
 5. Beim ersten Zugriff auf Ordner oder externe Laufwerke fragt macOS um Erlaubnis.
 
 Oder gib Claude einfach dieses Repository und sag, dass es die App für dich installieren soll.
 
-### Beim ersten Öffnen freigeben
+### Beim ersten Öffnen
 
-MaiPhoto ist nicht bei Apple registriert und wurde nicht von Apple geprüft. macOS blockiert die App deshalb zuerst. So gibst du sie frei:
-
-1. MaiPhoto doppelklicken und die Warnung mit „Fertig“ schließen. Nicht in den Papierkorb legen.
-2. „Systemeinstellungen“ > „Datenschutz & Sicherheit“ öffnen und nach unten zu „Sicherheit“ scrollen.
-3. Auf „Dennoch öffnen“ klicken und bestätigen, je nach macOS mit deinem Passwort. Die Taste ist etwa eine Stunde lang zu sehen.
-
-Danach startet MaiPhoto normal per Doppelklick. Gib nur eine App frei, die du von dieser Seite geladen hast: [Releases](https://github.com/vannguyethung/maiphoto-app/releases). Mehr dazu [bei Apple](https://support.apple.com/de-de/102445).
+MaiPhoto ist signiert und von Apple geprüft. Beim ersten Öffnen fragt macOS, ob du die aus dem Internet geladene App öffnen willst. Klick auf „Öffnen“.
 
 ### Download prüfen
 

@@ -52,7 +52,7 @@ MaiPhoto finds the presets you marked as favorites in Lightroom Classic and show
 - **People and chapters:** groups the faces in your photos by person and lets you correct the result, splits the day into chapters and shows where your selection has gaps.
 - **Swipe on the iPhone:** choose, see what MaiPhoto thinks of each photo, straighten with one tap and rotate, all in the browser on your own Wi-Fi, without an app and protected by a password that expires.
 - **JPEG copies:** with saved settings, logo and copyright, in several sizes at once if you like.
-- **Light and dark, in six languages:** English, German, Spanish, French, Italian and Vietnamese. Pick yours at the top right when no shoot is open. The videos are in English.
+- **Light and dark, in six languages:** English, German, Spanish, French, Italian and Vietnamese. MaiPhoto starts in your Mac’s language, otherwise in English. You can change it at the top right when no shoot is open. The videos are in English.
 
 The app only makes suggestions. You decide.
 
@@ -70,21 +70,15 @@ Formats: RAF, CR2, CR3, NEF, ARW, ORF, RW2, DNG, JPEG, HEIF, TIFF, MOV and MP4. 
 
 1. Download `MaiPhoto-…-mac.zip` from [Releases](https://github.com/vannguyethung/maiphoto-app/releases/latest) and double-click it.
 2. Drag `MaiPhoto.app` into your Applications folder.
-3. Open it and allow it once, see below.
+3. Open it and confirm with “Open”.
 4. Read the [terms of use](TERMS.md) at first launch and agree to them. Without that, the app can’t be used.
 5. macOS asks for permission the first time MaiPhoto opens a folder or an external drive.
 
 Or just give Claude this repository and tell it to install it for you.
 
-### Allow it the first time
+### First start
 
-MaiPhoto is not registered with Apple and has not been checked by Apple, so macOS blocks it at first. To allow it:
-
-1. Double-click MaiPhoto and close the warning with “Done”. Don’t move it to the Trash.
-2. Open System Settings > Privacy & Security and scroll down to “Security”.
-3. Click “Open Anyway” and confirm, depending on your macOS with your password. The button is available for about an hour.
-
-After that MaiPhoto opens normally. Only allow an app you downloaded from this page. More [from Apple](https://support.apple.com/en-us/102445).
+MaiPhoto is signed and checked by Apple. The first time you open it, macOS asks whether you want to open an app downloaded from the internet. Click “Open”.
 
 ### Verify the download
 

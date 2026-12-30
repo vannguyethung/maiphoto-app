@@ -4,10 +4,6 @@
 
 ## Installation
 
-### macOS won’t open MaiPhoto. Is it broken?
-
-No. MaiPhoto is not registered with Apple, so macOS blocks it the first time. [How to allow it](README.md#allow-it-the-first-time).
-
 ### Does it run on an Intel Mac or on Windows?
 
 No. MaiPhoto needs a Mac with Apple silicon (M1 or newer) and macOS 14 or newer.
@@ -182,6 +178,10 @@ Only kept clips: their cuts or, if there are none, the whole clip.
 
 No. Click “iPhone” on the Mac, share the shots, scan the code with the iPhone camera and enter the password shown on the Mac.
 
+### Does this also work on the iPad?
+
+Yes, just like on the iPhone. Click “iPhone” on the Mac and scan the code with the iPad’s camera.
+
 ### Can I straighten and rotate on the iPhone, too?
 
 Yes. If a photo is crooked, “Auto” with the angle appears at the top right: one tap straightens it. To set it yourself, use the icon with the two corners above it. Move the slider until it is level, or rotate in quarter turns, then tap “Done”. It arrives on the Mac the same way. Videos can only be rotated. The icon is missing in shares from an older version, so share those shots again.
@@ -192,9 +192,9 @@ The button with the four corners on the photo hides everything else, and you swi
 
 ### How secure is the connection to the iPhone?
 
-Only someone on the same network who has the QR code and enters the password from your Mac gets in. The password expires after ten minutes, and several wrong attempts lock it for a while. “Disconnect iPhone” also locks out devices that are already connected. The connection is not encrypted, though: use it on your own Wi-Fi, not on someone else’s, such as in a café or hotel.
+Only someone on the same network who has the QR code and enters the password from your Mac can get in. The password expires after ten minutes, and several wrong attempts lock it for a while. Under “Devices and Password” you can disconnect devices at any time. The connection is not encrypted, though: use it on your own Wi-Fi, not on someone else’s, such as in a café or hotel.
 
-### The iPhone doesn’t load.
+### The iPhone or iPad doesn’t load.
 
 On your Mac, click “iPhone” and check that sharing is turned on. Both must be on the same Wi-Fi, and the shoot must stay open on the Mac. If that doesn’t help, allow incoming connections for MaiPhoto in System Settings under “Network” > “Firewall”.
 

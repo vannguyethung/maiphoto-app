@@ -4,10 +4,6 @@
 
 ## Installation
 
-### macOS öffnet MaiPhoto nicht. Ist die App kaputt?
-
-Nein. MaiPhoto ist nicht bei Apple angemeldet, deshalb blockiert macOS die App beim ersten Mal. [So erlaubst du sie](README.de.md#beim-ersten-öffnen-freigeben).
-
 ### Läuft MaiPhoto auf einem Intel-Mac oder unter Windows?
 
 Nein. MaiPhoto braucht einen Mac mit Apple-Chip (M1 oder neuer) und macOS 14 oder neuer.
@@ -182,6 +178,10 @@ Nur behaltene Clips: ihre Ausschnitte oder, wenn es keine gibt, der ganze Clip.
 
 Nein. Am Mac „iPhone“ klicken, die Aufnahmen freigeben, den Code mit der iPhone-Kamera scannen und das Passwort eingeben, das am Mac steht.
 
+### Geht das auch auf dem iPad?
+
+Ja, genauso wie auf dem iPhone. Klick am Mac auf „iPhone“ und scanne den Code mit der Kamera des iPads.
+
 ### Kann ich auf dem iPhone auch begradigen und drehen?
 
 Ja. Ist ein Foto schief, steht oben rechts „Auto“ mit dem Winkel: Ein Tipp richtet es gerade. Selbst einstellen geht mit dem Symbol mit den zwei Winkeln darüber. Schieb den Regler, bis es gerade steht, oder dreh das Bild in Vierteln, und tipp auf „Fertig“. Am Mac kommt es genauso an. Videos lassen sich nur drehen. Bei Freigaben aus einer älteren Fassung fehlt das Symbol, dann gib die Aufnahmen neu frei.
@@ -192,9 +192,9 @@ Der Knopf mit den vier Ecken im Foto blendet alles andere aus, gewischt wird wie
 
 ### Wie sicher ist die Verbindung zum iPhone?
 
-Hinein kommt nur, wer im selben Netz ist, den QR-Code hat und das Passwort vom Mac eingibt. Das Passwort läuft nach zehn Minuten ab, und nach mehreren falschen Eingaben ist eine Weile gesperrt. „iPhone trennen“ sperrt auch schon verbundene Geräte aus. Die Verbindung ist aber nicht verschlüsselt: Nutze sie im eigenen WLAN, nicht in einem fremden wie im Café oder Hotel.
+Hinein kommt nur, wer im selben Netz ist, den QR-Code hat und das Passwort vom Mac eingibt. Das Passwort läuft nach zehn Minuten ab, und nach mehreren falschen Eingaben ist eine Weile gesperrt. Unter „Geräte und Passwort“ kannst du verbundene Geräte wieder trennen. Die Verbindung ist aber nicht verschlüsselt: Nutze sie im eigenen WLAN, nicht in einem fremden wie im Café oder Hotel.
 
-### Das iPhone lädt nicht.
+### iPhone oder iPad lädt nicht.
 
 Klick am Mac auf „iPhone“ und schau, ob die Freigabe eingeschaltet ist. Beide Geräte müssen im selben WLAN sein, und das Shooting muss am Mac offen bleiben. Hilft das nicht, erlaube in den Systemeinstellungen unter „Netzwerk“ > „Firewall“ eingehende Verbindungen für MaiPhoto.
 
