@@ -90,7 +90,7 @@ A chapter is one part of the day, such as the ceremony or the party. Click the b
 
 ### Can MaiPhoto suggest a finished selection, say 40 photos for an album?
 
-Yes. Once MaiPhoto has analyzed all photos, click “Suggest Selection” in the “Photos” view. Choose Tight, Medium, Generous or “My Number” and enter the number. Photos you already kept count too. MaiPhoto spreads the selection over your chapters and shows the next best photos below. One click takes a photo out or adds it. Nothing is kept until you confirm. The selection goes by sharpness, eyes and capture quality. MaiPhoto cannot know which moment matters to you.
+Yes. Once MaiPhoto has analyzed all photos, click “Suggest Selection” in the “Photos” view. Choose Tight, Medium, Generous or “My Number” and enter the number. Photos you already kept count too. MaiPhoto spreads the selection over your chapters and shows the next best photos below. One click takes a photo out or adds it. Nothing is kept until you confirm. The selection goes by sharpness, eyes and capture quality, holds back on near-identical pictures and uses what was learned from finished shoots. MaiPhoto cannot know which moment matters to you.
 
 ### Which group photo has everyone’s eyes open?
 

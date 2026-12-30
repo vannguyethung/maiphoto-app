@@ -90,7 +90,7 @@ Ein Kapitel ist ein Teil des Tages, etwa Trauung oder Feier. Klick über den Fot
 
 ### Kann MaiPhoto mir eine fertige Auswahl vorschlagen, zum Beispiel 40 Fotos fürs Album?
 
-Ja. Sobald alle Fotos bewertet sind, klick in der Ansicht „Fotos“ auf „Auswahl vorschlagen“. Wähle Knapp, Mittel, Großzügig oder „Eigene Anzahl“ und gib die Zahl ein. Schon behaltene Fotos zählen mit. MaiPhoto verteilt die Auswahl auf deine Kapitel und zeigt darunter die nächstbesten Fotos. Ein Klick nimmt ein Foto heraus oder dazu. Behalten wird erst, wenn du es bestätigst. Die Auswahl richtet sich nach Schärfe, Augen und Aufnahmequalität. Welcher Moment dir wichtig ist, kann MaiPhoto nicht wissen.
+Ja. Sobald alle Fotos bewertet sind, klick in der Ansicht „Fotos“ auf „Auswahl vorschlagen“. Wähle Knapp, Mittel, Großzügig oder „Eigene Anzahl“ und gib die Zahl ein. Schon behaltene Fotos zählen mit. MaiPhoto verteilt die Auswahl auf deine Kapitel und zeigt darunter die nächstbesten Fotos. Ein Klick nimmt ein Foto heraus oder dazu. Behalten wird erst, wenn du es bestätigst. Die Auswahl richtet sich nach Schärfe, Augen und Aufnahmequalität, hält sich bei fast gleichen Bildern zurück und nutzt, was an fertig sortierten Shootings gelernt wurde. Welcher Moment dir wichtig ist, kann MaiPhoto nicht wissen.
 
 ### Auf welchem Gruppenfoto haben alle die Augen offen?
 
